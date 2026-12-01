@@ -4,24 +4,22 @@
 > anything. Update it at every save point. Replace content — do not append.
 > History lives in git.
 
-**Session:** 0 — build not started
-**Last updated:** 1 December 2026 — by Project Governor, pre-build (spec v1.2)
+**Session:** 1
+**Last updated:** 1 December 2026 — session 1 (spec v1.2)
 **Live URL:** none yet [Rule: fill in after the first successful deploy]
 **Stage:** business logic and database [Rule: one of — business logic and database / second screen and access design / login and access rules together / deploy and maintain. Advance it when that stage's items are absorbed into Current state; decided by what exists.]
 **Supabase project:** not yet created — confirm "anika-wunschbaum" and create in session 1 [Rule: the only place project existence is recorded]
 
 ## Current state
-Nothing built. Repo contains CLAUDE.md, PROGRESS.md, product-spec.md, access-matrix.md, user-stories.md, reference/ (prototype, copy, screenshots, piano samples), wishes.csv (41 real wishes, DE/EN). The claude.ai prototype is live and stays the fallback until this build passes.
+Nothing built yet. First Session Setup done: docs/ holds product-spec.md, access-matrix.md, user-stories.md and reference/ (prototype, ui-text, copy, screenshots DE/EN, piano samples, label example); wishes.csv (41 real wishes, DE/EN) stays at the root for the seed. The claude.ai prototype is live and stays the fallback until this build passes.
 [Rule: what exists and works right now — never what is planned. Completed items are absorbed here in compressed form.]
 
 ## Last session
-None — the first build session has not happened yet.
+Session 1: First Session Setup — moved the spec, the access files and reference/ into docs/ and checked each is there. Next: confirm the Supabase project name, then create the project.
 [Rule: 3–5 lines maximum. Replace each session.]
 
 ## Remaining work
-- [ ] Builder: create the GitHub repo `wunschbaum` and upload all files flat to the root
 - [ ] Builder: create a free Resend account, add greenfriend.org, add the DNS records at Wix (not blocking — the site goes live without the email if not verified yet)
-- [ ] First Session Setup: create docs/, move the spec, the two access files and reference/ into it and check each is there; commit (CLAUDE.md Session Protocol)
 - [ ] Create Supabase project "anika-wunschbaum" (EU Frankfurt, Free) via MCP — confirm the name with the builder first; record the ref above
 - [ ] Build all tables (named migrations saved in supabase/migrations/) with RLS on every table from creation, the login-ready columns, profiles seeded with the organiser, anon's table grants revoked, the partial unique index on reservations, and the rules from docs/access-matrix.md (no anon policy; all access through the four functions) — no Auth; then write docs/supabase-setup.md
 - [ ] Seed script: campaign verbatim from docs/reference/copy-de-en.md; the 41 wishes verbatim from wishes.csv (gift + gift_en)
