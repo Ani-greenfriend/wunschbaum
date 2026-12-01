@@ -123,10 +123,14 @@ None yet (P1). Tool B adds the organiser login.
 
 ## 8. Environment variable names (never values)
 
-To be verified on the first live build (written by the Netlify Supabase extension):
-- VITE_SUPABASE_URL, VITE_SUPABASE_ANON_KEY — browser, publishable key
-- SUPABASE_URL or SUPABASE_DATABASE_URL, SUPABASE_SERVICE_ROLE_KEY — Netlify Functions only, secret key
-- RESEND_API_KEY, EMAIL_FROM, EMAIL_REPLY_TO, PUBLIC_SITE_URL — added by hand in Netlify
+Verified in Netlify (project wishing-tree-2026) on 1 Dec 2026 — the Supabase extension is connected to anika-wunschbaum, no prefix:
+- SUPABASE_DATABASE_URL — project URL — Netlify Functions
+- SUPABASE_SERVICE_ROLE_KEY — secret key — Netlify Functions only
+- SUPABASE_ANON_KEY — publishable key — not used (the browser never reads a table)
+- SUPABASE_JWT_SECRET — written by the extension — not used (no Auth)
+Added by hand: EMAIL_FROM, EMAIL_REPLY_TO, PUBLIC_SITE_URL (https://wishing-tree-2026.netlify.app). Still missing: RESEND_API_KEY (when greenfriend.org is verified in Resend).
+No VITE_ Supabase variables: the frontend talks only to /.netlify/functions/*.
+Key format (sb_ vs eyJ): to be confirmed by the builder.
 
 ## 9. Notes and flags
 

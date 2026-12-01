@@ -6,7 +6,7 @@
 
 **Session:** 1
 **Last updated:** 1 December 2026 — session 1 (spec v1.2)
-**Live URL:** none yet [Rule: fill in after the first successful deploy]
+**Live URL:** none yet (Netlify project wishing-tree-2026, https://wishing-tree-2026.netlify.app — visitor access on, nothing built yet) [Rule: fill in after the first successful deploy]
 **Stage:** business logic and database [Rule: one of — business logic and database / second screen and access design / login and access rules together / deploy and maintain. Advance it when that stage's items are absorbed into Current state; decided by what exists.]
 **Supabase project:** created — "anika-wunschbaum", ref rnguyidrbajqpmqyosgt, EU Frankfurt (eu-central-1), Free, org "Ani-greenfriend's Org" (1 Dec 2026) [Rule: the only place project existence is recorded]
 
@@ -37,11 +37,13 @@ Session 1: First Session Setup (docs/ created); paused the DMA Supabase project 
 - [ ] Refusal tests: every `no` in access-matrix.md tried through the public endpoints and direct REST with the publishable key; results pasted under Build decisions
 - [ ] Local test pass — full walkthrough of every view in both languages
 - [ ] Acceptance criteria pass — verify every criterion in spec Section "Acceptance Criteria" before deploy
-- [ ] Builder: connect Supabase to the Netlify site with the Supabase extension (after session 1 created the project); check the key values start with `sb_` (if `eyJ`: paste the publishable key by hand, add "rotate the secret key" to the Backlog); add PUBLIC_SITE_URL, EMAIL_FROM, EMAIL_REPLY_TO and (when ready) RESEND_API_KEY by hand; redeploy
+- [ ] Builder: check whether SUPABASE_SERVICE_ROLE_KEY starts with `sb_` or `eyJ` (if `eyJ`: add "rotate the secret key" to the Backlog); add RESEND_API_KEY when Resend is ready
+- [ ] Builder: turn off Netlify "Visitor access" (password lock) on wishing-tree-2026 before going public
 - [ ] Push to main → Netlify auto-deploys; share the live link
 [Rule: completed items leave this list and are absorbed into Current state. This list only shrinks.]
 
 ## Build decisions
+- Supabase extension connected with no prefix: the browser gets no Supabase variable at all; functions use SUPABASE_DATABASE_URL + SUPABASE_SERVICE_ROLE_KEY.
 - Save points are pushed straight to main (builder confirmed in session 1).
 - campaign is forced to one row by a `singleton` column (unique, check true).
 - Phone and WhatsApp are stored as display text; tel:/wa.me links are built from the digits.
