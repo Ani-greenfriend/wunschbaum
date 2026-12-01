@@ -6,7 +6,7 @@
 
 **Session:** 1
 **Last updated:** 1 December 2026 — session 1 (spec v1.2)
-**Live URL:** none yet (Netlify project wishing-tree-2026, https://wishing-tree-2026.netlify.app — visitor access on, nothing built yet) [Rule: fill in after the first successful deploy]
+**Live URL:** none yet (Netlify project wishing-tree-2026, https://wishing-tree-2026.netlify.app, publicly reachable — no visitor password) [Rule: fill in after the first successful deploy]
 **Stage:** business logic and database [Rule: one of — business logic and database / second screen and access design / login and access rules together / deploy and maintain. Advance it when that stage's items are absorbed into Current state; decided by what exists.]
 **Supabase project:** created — "anika-wunschbaum", ref rnguyidrbajqpmqyosgt, EU Frankfurt (eu-central-1), Free, org "Ani-greenfriend's Org" (1 Dec 2026) [Rule: the only place project existence is recorded]
 
@@ -26,7 +26,6 @@ Session 1: setup, Supabase project + schema + seed, Netlify connected, four func
 - [ ] Live test pass on wishing-tree-2026.netlify.app — reserve, delivery switch, release, donation report, personal link; then clean the test rows out of reservations/pledges/releases
 - [ ] Acceptance criteria pass — verify every criterion in spec Section "Acceptance Criteria" before deploy
 - [ ] Builder: add RESEND_API_KEY in Netlify when Resend is ready (secret)
-- [ ] Builder: turn off Netlify "Visitor access" (password lock) on wishing-tree-2026 before going public
 - [ ] Push to main → Netlify auto-deploys; share the live link
 [Rule: completed items leave this list and are absorbed into Current state. This list only shrinks.]
 
