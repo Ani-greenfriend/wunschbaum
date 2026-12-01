@@ -144,6 +144,8 @@ Key format: legacy JWT keys (`eyJ…`) — the extension wrote the legacy servic
 - Refusal test 1 Dec 2026 (SQL as role `anon`, same role as REST with the publishable key): select, insert, delete on all six tables → 42501 permission denied; `release_reservation` → 42501. Direct REST from the build container is blocked by its network policy; repeat over REST once live.
 - Release test 1 Dec 2026 (rolled back): second active reservation on one wish → unique_violation; release → releases row written, reservation cleared; second release → not_found.
 
+- 1 Dec 2026: organiser's live test rows (2 reservations, 1 release, 1 pledge, 18:16–18:20 UTC) deleted via execute_sql (data fix); tables empty, 41 wishes.
+
 ## 10. Change log
 
 | Date | Migration file | What |
