@@ -61,6 +61,8 @@ Every table also has: `created_by uuid → profiles.id` (nullable), `created_at 
 | index | `reservations_one_active_per_wish` | UNIQUE (wish_id) WHERE status <> 'released' — decides who wins a wish |
 
 ### pledges
+Table comment (shown in the dashboard): "Spenden über den Spendenknopf". **Do not rename tables or columns in the dashboard** — the functions use these names; a rename takes the page offline.
+
 | Field | Type | Constraint / default |
 |---|---|---|
 | donor_name, donor_email | text | nullable |
@@ -149,3 +151,4 @@ Key format: legacy JWT keys (`eyJ…`) — the extension wrote the legacy servic
 | 2026-12-01 | 20261201140000_create_core_schema.sql | profiles, campaign, wishes, reservations, pledges, releases; RLS on all; anon grants revoked; partial unique index; updated_at triggers; organiser profile seed |
 | 2026-12-01 | (data, scripts/seed.mjs) | campaign row + 41 wishes seeded |
 | 2026-12-01 | 20261201160000_release_reservation_fn.sql | release_reservation(p_token_hash) for the manage function; service_role only |
+| 2026-12-01 | 20261201183000_restore_pledges_name.sql | dashboard rename pledges → "Spende" (18:19) broke tree and pledge; name restored, description kept as table comment |

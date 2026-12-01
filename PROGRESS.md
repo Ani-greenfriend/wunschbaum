@@ -55,6 +55,7 @@ Session 1: setup, Supabase project + schema + seed, Netlify connected, four func
 [Rule: one line per decision not in the spec — formats, naming, library picks.]
 
 ## Known issues
+- 1 Dec 18:19–18:3x: pledges was renamed to "Spende" in the dashboard; tree and pledge failed (page showed no data) until the name was restored by migration. Table and column names must not be changed in the dashboard.
 - manage only finds rows in status `reserved` (access-matrix §6 #4). Once the organiser marks a gift `received`, the donor's personal link shows "Dieser Link ist nicht (mehr) gültig". If that should show the wish read-only instead, the matrix needs revising first.
 - The build container cannot reach *.supabase.co (network policy), so functions are not yet tested end-to-end against the database; test after the first deploy.
 [Rule: bugs, edge cases, deferred fixes. One line each. Remove when resolved.]
