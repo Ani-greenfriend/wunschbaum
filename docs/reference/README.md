@@ -11,6 +11,7 @@ This folder is the **source of truth** for how the tool looks, what every text s
 | `copy-de-en.md` | The organiser's campaign texts and settings (why, Friedensdorf text with `## ` subheadings, payment references per language, addresses, bank, contact, disclaimer). | Seed data, verbatim. |
 | `piano/*.mp3` | 24 grand-piano samples (FluidR3 GM, MIT licence) used by the music. | Ship as static assets. |
 | `screenshots/de/*.png`, `screenshots/en/*.png` | Laptop (1360 px) and phone (390 px) at 2×: `00` full page, `01` first screen, `02` list view, `03` wish modal, `04` confirmation (to Anika), `05` confirmation (direct), `06` release "Are you sure?", `07` wish already taken, `08` donation modal, `09` all wishes granted, `10` privacy short info. |
+| `confirmation-{DE,EN}-{organiser,direct}.pdf` | The 4 confirmation PDFs (hand-over: no label; post: with label). | Match the layout. |
 | `label-example-DE.pdf` | The package label PDF for wish 007 (DE). | Match the layout: Betreff + number top-left, divider, recipient address bottom-right. | Side-by-side comparison for the visual-match acceptance criterion. |
 
 **Behaviour to reproduce exactly (summary — the prototype is the detail):**
@@ -24,7 +25,7 @@ This folder is the **source of truth** for how the tool looks, what every text s
 
 **Deliberate differences — the spec wins here, nowhere else:**
 1. **No organiser UI** in this tool: the ⚙ gear in the top bar, the admin menu, wizard and manage views are not built (Tool B later). Without the gear the top bar is otherwise identical.
-2. **Personal link** `/r/<token>` and the **confirmation email** exist in the build (the prototype used a claude.ai identity instead). The confirmation already says "You will receive an email with your details"; the email itself is sent by the build (the prototype sends none).
+2. **Personal link** `/r/<token>` and the **confirmation email** exist in the build (the prototype used a claude.ai identity instead). No confirmation email for the 2026 launch: the confirmation has the download button and says "Lade dir deine Bestätigung herunter …".
 3. An invisible **honeypot field** and a 3-second fill-time check in the wish and donation forms (no CAPTCHA, no Cloudflare — the organiser's decision). Nothing visible changes.
 4. **Data notice:** build the privacy short-info overlay exactly as in the prototype (footer link + link in the consent line). When the services are set up, add one sentence naming the processors (Netlify, Supabase EU Frankfurt, Resend) — confirm with the organiser first.
 6. **Release notice:** the build also writes a `releases` row and emails the organiser when a donor releases (the prototype shows this as a red box in its organiser view, which is not built here).

@@ -347,7 +347,7 @@ Checkbox text (as in the prototype): "Ich bin einverstanden, dass meine Angaben 
   3. **Vorbeibringen** (organiser) — "Bring das eingepackte Geschenk bis **22. Dezember 2026** zu Anika Lerch:" + drop-off address. (Option A is hand-over only; posting goes directly to Friedensdorf, Option B.) In the step-3 fold-out each option shows its full address under its description. Wish pop-up: under the chips the small line "Zum Schutz der Kinder ohne Namen – nur mit Nummer."; the reminder note sits above the reserve button; details, delivery choice and reminder note share ONE beige box, separated by thin lines; the details heading is just "Deine Angaben" / "Your details".
   - Soft gold box: "Du kannst diese Details jederzeit wieder öffnen, indem du am Baum auf deinen gelben Anhänger **Nr. 007** tippst. Etwa eine Woche vor der Frist schickt dir Anika außerdem eine kurze Erinnerung per E-Mail." (plus, in the built tool, one line that the link was also emailed — only when the email arm is on).
   - Buttons: dark "Zurück zum Baum"; outline "Reservierung aufheben" (hidden after release_until).
-- **Releasing (button at the bottom; below it the small line "Doch keine Zeit? Du kannst die Reservierung bis zum 20. Dezember 2026 aufheben." — no link under the title):** opens an inline confirmation box (light red): "**Bist du sicher?** Wunsch Nr. 007 hängt dann wieder am Baum und jemand anderes kann ihn übernehmen." with "Ja, aufheben" (red) and "Nein, behalten". Only "Ja" releases.
+- **Releasing (button at the bottom, no extra line below it; the deadline 20 Dec is in the PDF and FAQ):** opens an inline confirmation box (light red): "**Bist du sicher?** Wunsch Nr. 007 hängt dann wieder am Baum und jemand anderes kann ihn übernehmen." with "Ja, aufheben" (red) and "Nein, behalten". Only "Ja" releases.
 - **Removed (do not build):** step 4 "Ist unterwegs", "Erinnere mich" calendar links, tracking numbers, the 📦/📍 icons, any instruction to put something inside the gift.
 
 ### How it works (directly below the tree; no box)
@@ -361,6 +361,18 @@ Checkbox text (as in the prototype): "Ich bin einverstanden, dass meine Angaben 
 - Clear space above (≈ 96 px). Eyebrow "HINTERGRUND" / "BACKGROUND", heading "Warum – und für wen". Two panels side by side (stacked on phone):
   - **Left (first on phone):** eyebrow "FÜR WEN WIR SAMMELN", heading "Friedensdorf Oberhausen", the `for_whom` text rendered as paragraphs with gold uppercase subheadings ("WEIHNACHTEN IM FRIEDENSDORF", "NOCH MEHR HELFEN?"), then (≈ 24 px space) "Wenn du mehr wissen möchtest: friedensdorf.de" (link, new tab). **No chip with child count/ages.**
   - **Right (second on phone):** eyebrow "PERSÖNLICH" / "PERSONAL", heading "Warum ich das mache" / "Why I'm doing this", the `why` text, then (≈ 34 px space) "Danke für Eure Teilnahme, Anika" / "Thank you for taking part, Anika" in italic gold serif.
+
+### Language links (added 1 Dec 2026)
+- `?lang=de` / `?lang=en` in the URL opens the page in that language and remembers it (overrides the browser language). Shared links: https://wishing-tree-2026.netlify.app/?lang=de and https://wishing-tree-2026.netlify.app/?lang=en. Without the parameter: saved choice, else browser language (de* → DE, else EN).
+
+### Gift idea links (added 1 Dec 2026)
+- Every wish has an optional `link` (inspiration only; column "Link (Inspiration)" in wishes.csv; tracking parameters removed). In the wish pop-up and in the confirmation the gift title is a link (underlined, small red ↗) that opens the page in a NEW TAB (`target="_blank" rel="noopener noreferrer"`), the wishing tree stays open. Step 1 adds: "Ein Tipp auf den Wunsch zeigt eine Geschenkidee – die Links sind nur Inspiration." / "Tap the wish for a gift idea – the links are just inspiration." Wishes without a link show the plain title.
+
+### Confirmation PDF instead of a confirmation email (decision 1 Dec 2026)
+- No email is sent at reservation for the 2026 launch (Resend code may stay, switched off). Thank-you and reminder emails are sent by hand by the organiser (CSV export from `reservations`, BCC).
+- The confirmation shows, right under the green thank-you line, the line "Wichtig: Lade deine Reservierung herunter, damit du alle Details für die nächsten Schritte zur Hand hast." / "Important: download your reservation so you have all the details ready for the next steps." and below it a large red button "📄 Bestätigung & Aufkleber herunterladen" / "📄 Download confirmation & label". It is also shown when a donor re-opens their own yellow tag. File name `wunschbaum-nr-013.pdf`.
+- The PDF (one A4 page, page language) exists in 4 versions — DE/EN × hand-over/post: top "DEINE RESERVIERUNG / YOUR RESERVATION", "Wunsch Nr. 013 / Wish No. 013" (red), gift, line "Mädchen, 5 Jahre · Budget €20–30 · Reserviert von <name>"; rows Abgabe (chosen way + address), Frist, Doch keine Zeit? (release until 20 Dec or write to anikalerch@greenfriend.org), Einpacken. **Post (direct):** the Einpacken row points to the label, and the cut-out label follows (Betreff + Nr. top-left, recipient Dinslaken bottom-right); button "Bestätigung & Aufkleber herunterladen". **Hand-over to Anika (organiser):** NO label; the Einpacken row says to write „Nr. 013 · Wishing Tree 2026“ on the wrapping; button "Bestätigung herunterladen" / "Download confirmation". Reference: docs/reference/confirmation-{DE,EN}-{organiser,direct}.pdf.
+- Texts: note under the confirmation (ONLY for postal delivery; none for hand-over to Anika) "Lade deine Bestätigung inkl. Aufkleber herunter. Die Details öffnest du jederzeit wieder über deinen gelben Anhänger Nr. 013 – auf demselben Gerät wie beim Reservieren." / "Download your confirmation incl. label. You can reopen the details any time by tapping your yellow tag No. 013 – on the same device you used to reserve."; note in the wish pop-up "Nach dem Reservieren siehst du sofort alle Details und kannst sie als PDF herunterladen – inklusive Aufkleber für dein Geschenk."
 
 ### Confirmation look (both languages)
 - Same look as the wish pop-up: red "WUNSCH NR. 001" / "WISH NO. 001", gift as large serif title, chips (girl/boy + age, budget), then a green line "🎉 Reserved – thank you, you're putting a smile on a child's face!" / "🎉 Reserviert – danke, du zauberst einem Kind ein Lächeln ins Gesicht!"; the three steps in ONE light box separated by thin lines; reminder note as plain centred text.
@@ -415,6 +427,7 @@ Checkbox text (as in the prototype): "Ich bin einverstanden, dass meine Angaben 
 - Payment reference = payment_reference_de on the German page, payment_reference_en on the English page.
 - Donations so far = count of pledges.
 - Phone tree: 13 slots = 12 wishes + donation tag; order own → open (alternating girl/boy) → granted.
+- Phone tree (≤600 px): the tree bleeds 14 px into the side margins; up to 14 tags at fixed slots spread to the branch tips (x 130–870 of 1000), tag width 16.2 % of the tree; exact slots in the prototype (positions()).
 - Phone list view: one column of cards, max. 300 px wide and centred; card content centred; wish number 14 px (laptop 12 px).
 
 **Output:** Numbers, labels and layout on screen.
@@ -527,8 +540,9 @@ Checkbox text (as in the prototype): "Ich bin einverstanden, dass meine Angaben 
 | 21 | Visual match with the prototype | Each screen in `docs/reference/screenshots` is reproduced at the same viewport (1360 px and 390 px): layout, colours, fonts, illustrations, tag and modal shapes, texts; differences only where reference/README.md lists them. Claude Code screenshots its build at those widths and compares side by side before marking any screen done | [ ] |
 | 22 | Copy matches verbatim | Every visible string on every screen and state (DE and EN) matches `docs/reference/ui-text-de-en.md` and the prototype, except the differences in reference/README.md; Claude Code diffs its rendered text against the file | [ ] |
 | 23 | Every `no` in access-matrix.md | Each refusal is tested and the result pasted into PROGRESS.md before the first public deploy | [ ] |
-| 24 | Release notice | A donor release writes one releases row (seen=false) and, with RESEND_API_KEY set, emails the organiser "Wunsch Nr. 007 wurde wieder freigegeben" |
+| 24 | Release notice | A donor release writes one releases row (seen=false); the organiser sees it in Supabase (email only if RESEND_API_KEY is set later) "Wunsch Nr. 007 wurde wieder freigegeben" |
 | 25 | Package label | The PDF shows only "Betreff: Wishing Tree 2026", "Nr. 007" top-left and the recipient address (Friedensdorf International, Lanterstraße 21, 46539 Dinslaken) bottom-right, separated by a line; matches docs/reference/label-example-DE.pdf |
+| 27 | Confirmation PDF | After reserving, the button downloads wunschbaum-nr-{code}.pdf with reservation details + label, matching docs/reference/confirmation-*.pdf; no email is sent |
 | 26 | Privacy short info | Footer link and consent-line link open the overlay with the prototype text; an open form keeps its input |
 
 ---

@@ -17,9 +17,9 @@ EN
 DE
 23
 TAGE
-09
+01
 STD.
-46
+28
 MIN.
 bis
 Weihnachten
@@ -164,7 +164,7 @@ Bastelset Freundschaftsbänder
 Mädchen · 10 Jahre
 SO FUNKTIONIERT'S
 Drei Schritte zu einem Lächeln
-Wunsch aussuchen & reservieren. Suche dir einen Wunsch aus, den du gern erfüllen möchtest, und reserviere ihn, damit ihn niemand anderes nimmt.
+Wunsch aussuchen & reservieren. Suche dir einen Wunsch aus, den du gern erfüllen möchtest, und reserviere ihn, damit ihn niemand anderes nimmt. Ein Tipp auf den Wunsch zeigt eine Geschenkidee – die Links sind nur Inspiration.
 🎄 Zum Baum ↑
 No. 7
 Geschenk kaufen & einpacken. Besorge das Geschenk für max. €20–30, packe es schön ein und schreibe die Wunschnummer gut sichtbar auf das Geschenkpapier. Wenn du magst, schreib dem Kind noch ein paar Weihnachtsgrüße dazu.
@@ -311,7 +311,7 @@ Musik
 ```
 ×
 WUNSCH NR. 001
-Simon Jump Spielmatte
+Simon Jump Spielmatte↗
 👦 Junge, 10 Jahre
 💶 €20–30
 
@@ -327,7 +327,7 @@ Friedensdorf International
 Lanterstraße 21
 46539 Dinslaken
 
-Nach dem Reservieren siehst du sofort alle Details. Etwa eine Woche vor der Frist schickt dir Anika eine kurze Erinnerung per E-Mail.
+Nach dem Reservieren siehst du sofort alle Details und kannst sie als PDF herunterladen – beim Versand per Post inklusive Paketaufkleber.
 
 🎁 Diesen Wunsch erfüllen
 
@@ -339,12 +339,15 @@ Mit dem Reservieren sagst du zu, dass das Geschenk bis 22. Dezember 2026 ankommt
 ```
 ×
 WUNSCH NR. 001
-Simon Jump Spielmatte
+Simon Jump Spielmatte↗
 👦 Junge, 10 Jahre
 💶 €20–30
 
 🎉 Reserviert – danke, du zauberst einem Kind ein Lächeln ins Gesicht!
 
+Wichtig: Lade deine Reservierung herunter, damit du alle Details für die nächsten Schritte zur Hand hast.
+
+📄 Bestätigung herunterladen
 1
 Geschenk kaufen
 
@@ -363,11 +366,7 @@ Bert Haanstrakade 132, 1087DN Amsterdam
 
 Doch lieber direkt an Friedensdorf Oberhausen schicken?
 
-Du bekommst eine E-Mail mit allen Details. Du kannst sie auch jederzeit wieder öffnen, indem du am Baum auf deinen gelben Anhänger Nr. 001 tippst.
-
 Zurück zum Baum Reservierung aufheben
-
-Doch keine Zeit? Du kannst die Reservierung bis zum 20. Dezember 2026 aufheben.
 ```
 
 ### Confirmation — direct to Friedensdorf
@@ -375,12 +374,15 @@ Doch keine Zeit? Du kannst die Reservierung bis zum 20. Dezember 2026 aufheben.
 ```
 ×
 WUNSCH NR. 001
-Simon Jump Spielmatte
+Simon Jump Spielmatte↗
 👦 Junge, 10 Jahre
 💶 €20–30
 
 ✓ Du erfüllst diesen Wunsch
 
+Wichtig: Lade deine Reservierung herunter, damit du alle Details für die nächsten Schritte zur Hand hast.
+
+📄 Bestätigung & Aufkleber herunterladen
 1
 Geschenk kaufen
 
@@ -401,11 +403,9 @@ Lanterstraße 21
 
 Doch lieber zu Anika Lerch bringen?
 
-Du bekommst eine E-Mail mit allen Details. Du kannst sie auch jederzeit wieder öffnen, indem du am Baum auf deinen gelben Anhänger Nr. 001 tippst.
+Lade deine Bestätigung inkl. Aufkleber herunter. Die Details öffnest du jederzeit wieder über deinen gelben Anhänger Nr. 001 – auf demselben Gerät wie beim Reservieren.
 
 Zurück zum Baum Reservierung aufheben
-
-Doch keine Zeit? Du kannst die Reservierung bis zum 20. Dezember 2026 aufheben.
 ```
 
 ### Release — are you sure
@@ -511,9 +511,9 @@ EN
 DE
 23
 DAYS
-09
+01
 HRS
-46
+27
 MIN
 until
 Christmas
@@ -658,7 +658,7 @@ Friendship bracelet craft set
 girl · 10 years
 HOW IT WORKS
 Three steps to a smile
-Pick & reserve a wish. Pick a wish you would like to buy and reserve it, so nobody else can take it.
+Pick & reserve a wish. Pick a wish you would like to buy and reserve it, so nobody else can take it. Tap the wish for a gift idea – the links are just inspiration.
 🎄 To the tree ↑
 No. 7
 Buy & wrap the gift. Spend max. €20–30 on the gift, wrap it nicely and write the wish number clearly on the wrapping. If you like, add a few Christmas greetings for the child.
@@ -805,7 +805,7 @@ Music
 ```
 ×
 WISH NO. 001
-Simon Jump dance/play mat
+Simon Jump dance/play mat↗
 👦 Boy, 10 years
 💶 €20–30
 
@@ -821,7 +821,7 @@ Friedensdorf International
 Lanterstraße 21
 46539 Dinslaken
 
-After reserving you'll see all the details right away. About a week before the deadline, Anika will send you a short reminder by email.
+After reserving you'll see all the details right away and can download them as a PDF – if you send it by post, including the parcel label.
 
 🎁 Grant this wish
 
@@ -833,12 +833,15 @@ By reserving you commit to getting the gift there by 22 December 2026. You can r
 ```
 ×
 WISH NO. 001
-Simon Jump dance/play mat
+Simon Jump dance/play mat↗
 👦 Boy, 10 years
 💶 €20–30
 
 🎉 Reserved – thank you, you're putting a smile on a child's face!
 
+Important: download your reservation so you have all the details ready for the next steps.
+
+📄 Download confirmation
 1
 Buy the gift
 
@@ -857,11 +860,7 @@ Bert Haanstrakade 132, 1087DN Amsterdam
 
 Would you rather send it directly to Friedensdorf Oberhausen?
 
-You will receive an email with your details. You can also open them any time by tapping your yellow tag No. 001 on the tree.
-
 Back to the tree Release reservation
-
-Can't make it after all? You can release your reservation until 20 December 2026.
 ```
 
 ### Confirmation — direct to Friedensdorf
@@ -869,12 +868,15 @@ Can't make it after all? You can release your reservation until 20 December 2026
 ```
 ×
 WISH NO. 001
-Simon Jump dance/play mat
+Simon Jump dance/play mat↗
 👦 Boy, 10 years
 💶 €20–30
 
 ✓ You're granting this wish
 
+Important: download your reservation so you have all the details ready for the next steps.
+
+📄 Download confirmation & label
 1
 Buy the gift
 
@@ -895,11 +897,9 @@ Lanterstraße 21
 
 Would you rather bring it to Anika Lerch?
 
-You will receive an email with your details. You can also open them any time by tapping your yellow tag No. 001 on the tree.
+Download your confirmation incl. label. You can reopen the details any time by tapping your yellow tag No. 001 – on the same device you used to reserve.
 
 Back to the tree Release reservation
-
-Can't make it after all? You can release your reservation until 20 December 2026.
 ```
 
 ### Release — are you sure

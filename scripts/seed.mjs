@@ -9,7 +9,7 @@ import path from 'node:path';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const copy = readFileSync(path.join(root, 'docs/reference/copy-de-en.md'), 'utf8').replace(/\r\n/g, '\n');
-const csv = readFileSync(path.join(root, 'wishes.csv'), 'utf8').replace(/\r\n/g, '\n');
+const csv = readFileSync(path.join(root, 'docs/wishes.csv'), 'utf8').replace(/\r\n/g, '\n');
 
 const q = (v) => (v === null || v === undefined || v === '' ? 'null' : `'${String(v).replace(/'/g, "''")}'`);
 
