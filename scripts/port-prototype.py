@@ -180,7 +180,7 @@ js = sub(js, 'function personName(by){ const ct=S.contacts[by]; return ct && ct.
 # Wish modal: reserving closed after the deadline; fill-time start.
 js = sub(js, '''  const readOnly = !S.demo && (S.canWrite===false);''',
              '''  if(isClosed(c)){
-    openModal(`<div class="bigtag"><div class="no">${L("WISH NO.","WUNSCH NR.")} ${esc(w.code)}</div><div class="w">${esc(giftOf(w))}</div>${meta}<p class="note" style="font-size:15px">${L("The campaign has ended – thank you!","Die Aktion ist abgeschlossen – danke!")}</p><button class="btn dark full" id="other">${L("Back to the tree","Zurück zum Baum")}</button></div>`);
+    openModal(`<div class="bigtag"><div class="no">${L("WISH NO.","WUNSCH NR.")} ${esc(w.code)}</div><div class="w">${esc(giftOf(w))}</div>${meta}<p class="note" style="font-size:15px">${L("The initiative has ended – thank you!","Die Aktion ist abgeschlossen – danke!")}</p><button class="btn dark full" id="other">${L("Back to the tree","Zurück zum Baum")}</button></div>`);
     $("#other").onclick=closeModal; return;
   }
   S.formOpenedAt = Date.now();
@@ -202,7 +202,7 @@ RESERVE = r'''async function reserve(w){
   }catch(e){
     btn.disabled=false; btn.textContent="🎁 "+L("Grant this wish","Diesen Wunsch erfüllen");
     err.textContent = e.code==="taken" ? L("Someone was faster – this wish has just been taken. Feel free to pick another one!","Da war jemand schneller – dieser Wunsch ist gerade vergeben worden. Suche dir gern einen anderen aus!")
-      : e.code==="closed" ? L("The campaign has ended – thank you!","Die Aktion ist abgeschlossen – danke!")
+      : e.code==="closed" ? L("The initiative has ended – thank you!","Die Aktion ist abgeschlossen – danke!")
       : e.code==="invalid" ? (e.status===422 ? L("Please check your name and email.","Bitte prüf deinen Namen und deine E-Mail-Adresse.") : L("That didn't work. Please try again in a moment.","Das hat nicht geklappt. Bitte versuch es gleich noch einmal."))
       : L("That didn't work. Please try again in a moment.","Das hat nicht geklappt. Bitte versuch es gleich noch einmal.");
     if(e.code==="taken") refresh();

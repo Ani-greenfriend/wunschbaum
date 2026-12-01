@@ -36,7 +36,7 @@ Session 1: setup, Supabase project + schema + seed, Netlify connected, four func
 - No undo for a donation report (nothing is deleted); after a report the panel shows "✓ Danke für deine Spende!" and "Weitere Spende melden".
 - Donation count shown only in the donation panel (as in the reference); the red card and pop-up show none.
 - The "🖨️ Oder Aufkleber drucken" button is shown (spec Export arm); the reference screenshots lack it only because the prototype had no download capability there. PDF via jspdf (npm), downloaded in the browser.
-- Deadline passed: tapping an open wish shows "Die Aktion ist abgeschlossen – danke!" / EN "The campaign has ended – thank you!" (EN wording mine; the spec gives only DE).
+- Deadline passed: tapping an open wish shows "Die Aktion ist abgeschlossen – danke!" / EN "The initiative has ended – thank you!" (EN wording mine; the spec gives only DE).
 - Invalid personal link card: "Dieser Link ist nicht (mehr) gültig." + "Zum Baum" / EN "This link is not (or no longer) valid." + "To the tree" (EN wording mine).
 - Fonts: Fraunces + DM Sans from Google Fonts, as in the prototype. Reference screenshots were captured without them, so letter shapes differ there; layout matches.
 - Function routes: /api/tree (GET), /api/reserve, /api/manage, /api/pledge (POST JSON). Shared code in netlify/lib/.
