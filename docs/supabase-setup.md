@@ -92,11 +92,11 @@ Seed: one row — Anika Lerch, anikalerch@greenfriend.org, role 'organiser'.
 | Table | anon | Mechanism | Matrix line |
 |---|---|---|---|
 | all six tables | no policy, no table grant (revoked at creation); RLS on | default deny | §6 #1, #6 |
-| campaign, wishes (+ counts from reservations, pledges) | read only the public projection | Netlify function `tree` (not yet built) | §6 #2 |
-| reservations | create one row | Netlify function `reserve` + partial unique index | §6 #3 |
-| reservations | token holder: change delivery (until deadline), release (until release_until, Europe/Berlin) | Netlify function `manage` (not yet built) | §6 #4 |
-| pledges | create one row | Netlify function `pledge` (not yet built) | §6 #5 |
-| releases | written as a side effect of a release | Netlify function `manage` (not yet built) | §6 #5b |
+| campaign, wishes (+ counts from reservations, pledges) | read only the public projection | Netlify function `tree` (/api/tree, GET) | §6 #2 |
+| reservations | create one row | Netlify function `reserve` (/api/reserve) + partial unique index | §6 #3 |
+| reservations | token holder: change delivery (until deadline), release (until release_until, Europe/Berlin) | Netlify function `manage` (/api/manage; actions get, delivery, release) | §6 #4 |
+| pledges | create one row | Netlify function `pledge` (/api/pledge) | §6 #5 |
+| releases | written as a side effect of a release | Netlify function `manage` → DB function `release_reservation` (one transaction) | §6 #5b |
 | profiles | no access | default deny | §1 profiles |
 
 Organiser: works in the Supabase dashboard as platform owner until Tool B exists.
@@ -112,6 +112,7 @@ Organiser: works in the Supabase dashboard as platform owner until Tool B exists
 | Function | Security | Callable by | Checks first | Does |
 |---|---|---|---|---|
 | `public.set_updated_at()` | INVOKER, `search_path = ''` | triggers only (EXECUTE revoked from public, anon, authenticated) | — | sets `new.updated_at` |
+| `public.release_reservation(p_token_hash text) → jsonb` | INVOKER, `search_path = ''`, schema-qualified | service_role only (the `manage` function); EXECUTE revoked from public, anon, authenticated | hash format; today (Europe/Berlin) ≤ campaign.release_until else `release_closed`; one row with that hash and status `reserved` (locked FOR UPDATE) else `not_found` | inserts one releases row (wish, code, gift, donor name/email, delivery, seen=false), then sets status `released` and clears donor_name, donor_email, manage_token_hash; returns code, gift, donor name/email, delivery for the organiser notice |
 
 ## 6. Buckets
 
@@ -138,9 +139,13 @@ Key format: legacy JWT keys (`eyJ…`) — the extension wrote the legacy servic
 - Seed: `node scripts/seed.mjs` prints idempotent SQL (campaign from docs/reference/copy-de-en.md, 41 wishes from wishes.csv); applied 1 Dec 2026 via execute_sql. Re-running it updates texts and wishes and never touches reservations or pledges.
 - Retention: on 31 January 2027 anonymise donor_name, donor_email (and manage_token_hash) in reservations, pledges and releases (manual runbook step).
 
+- Refusal test 1 Dec 2026 (SQL as role `anon`, same role as REST with the publishable key): select, insert, delete on all six tables → 42501 permission denied; `release_reservation` → 42501. Direct REST from the build container is blocked by its network policy; repeat over REST once live.
+- Release test 1 Dec 2026 (rolled back): second active reservation on one wish → unique_violation; release → releases row written, reservation cleared; second release → not_found.
+
 ## 10. Change log
 
 | Date | Migration file | What |
 |---|---|---|
 | 2026-12-01 | 20261201140000_create_core_schema.sql | profiles, campaign, wishes, reservations, pledges, releases; RLS on all; anon grants revoked; partial unique index; updated_at triggers; organiser profile seed |
 | 2026-12-01 | (data, scripts/seed.mjs) | campaign row + 41 wishes seeded |
+| 2026-12-01 | 20261201160000_release_reservation_fn.sql | release_reservation(p_token_hash) for the manage function; service_role only |

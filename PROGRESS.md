@@ -11,7 +11,7 @@
 **Supabase project:** created — "anika-wunschbaum", ref rnguyidrbajqpmqyosgt, EU Frankfurt (eu-central-1), Free, org "Ani-greenfriend's Org" (1 Dec 2026) [Rule: the only place project existence is recorded]
 
 ## Current state
-Supabase project anika-wunschbaum: six tables (campaign, wishes, reservations, pledges, releases, profiles) with RLS on, no anon policy or grant, partial unique index on reservations, updated_at triggers; seeded with the campaign row (copy-de-en.md), 41 wishes (wishes.csv) and the organiser profile. docs/supabase-setup.md written. No frontend or functions yet. First Session Setup done: docs/ holds product-spec.md, access-matrix.md, user-stories.md and reference/ (prototype, ui-text, copy, screenshots DE/EN, piano samples, label example); wishes.csv (41 real wishes, DE/EN) stays at the root for the seed. The claude.ai prototype is live and stays the fallback until this build passes.
+Supabase project anika-wunschbaum: six tables (campaign, wishes, reservations, pledges, releases, profiles) with RLS on, no anon policy or grant, partial unique index on reservations, updated_at triggers; seeded with the campaign row (copy-de-en.md), 41 wishes (wishes.csv) and the organiser profile. docs/supabase-setup.md written. Netlify functions built: tree, reserve, manage, pledge (/api/*; netlify/lib shared helpers and email templates); DB function release_reservation. Vite/React/Tailwind scaffold builds (empty page). Netlify project wishing-tree-2026 is connected to Supabase; EMAIL_FROM, EMAIL_REPLY_TO, PUBLIC_SITE_URL set. First Session Setup done: docs/ holds product-spec.md, access-matrix.md, user-stories.md and reference/ (prototype, ui-text, copy, screenshots DE/EN, piano samples, label example); wishes.csv (41 real wishes, DE/EN) stays at the root for the seed. The claude.ai prototype is live and stays the fallback until this build passes.
 [Rule: what exists and works right now — never what is planned. Completed items are absorbed here in compressed form.]
 
 ## Last session
@@ -20,21 +20,19 @@ Session 1: First Session Setup (docs/ created); paused the DMA Supabase project 
 
 ## Remaining work
 - [ ] Builder: create a free Resend account, add greenfriend.org, add the DNS records at Wix (not blocking — the site goes live without the email if not verified yet)
-- [ ] Netlify functions: tree (public projection only), reserve (honeypot + 3 s check, 10 KB limit, validation, atomic insert, token hash), manage (token → own row; delivery change; release until 20 Dec), pledge
 - [ ] Build top bar and hero — language switch, countdown, "So funktioniert's ↓"
 - [ ] Build tree and list view — laptop layout (all wishes, switch left, progress right), phone layout (12 + donation tag on the tips, note), tag states (open, VERGEBEN, DEINER), polling every 20 s
 - [ ] Build wish modal — empty fields, consent + notice link, delivery cards, notes, "someone was faster"
 - [ ] Build confirmation view and /r/<token> — wish-tag header (number, gift, chips, green thank-you line), three steps in one box, label box (no copy button), "Doch lieber …?", release link + button with "Bist du sicher?", token kept in browser storage
 - [ ] Build How it works, Background (why + Friedensdorf with subheadings and link), donation panel and donation modal (payment reference per language, report repeats, disclaimer), wrapping tips, FAQ, contact box, all-granted box
 - [ ] Build music button (♪, after tap only; Jingle Bells → Deck the Halls → Stille Nacht → walk-up) with samples from docs/reference/piano/ as static assets
-- [ ] Wire email arm: confirmation email from reserve, sending from greenfriend.org via Resend; 'skipped' when RESEND_API_KEY is absent; 'failed' + error on a failed send
+- [ ] Email arm: code done in reserve (sent/failed/skipped); test a real send once RESEND_API_KEY is set
 - [ ] Wire export: PDF label in the browser — Betreff + number top-left, divider, recipient address bottom-right; no gift (spec Section 3, docs/reference/label-example-DE.pdf)
-- [ ] Release record: `manage` writes a releases row before clearing a donor's reservation and emails the organiser ("Wunsch Nr. … wurde wieder freigegeben")
 - [ ] Footer + privacy short-info overlay (footer link and consent-line link; form stays intact)
 - [ ] Public endpoint protections before the first public deploy: forms post to the functions only; honeypot and fill-time check; 10 KB limit; every field validated. No CAPTCHA (organiser's decision), no rate limit
 - [ ] GDPR: consent checkbox (prototype wording, not pre-ticked, consent_at stored) and the full notice behind "Datenschutz"/"Privacy" (spec Section 7)
 - [ ] Visual and copy match: screenshots at 1360 px and 390 px, DE and EN, side by side with docs/reference/screenshots; rendered text diffed against ui-text-de-en.md
-- [ ] Refusal tests: every `no` in access-matrix.md tried through the public endpoints and direct REST with the publishable key; results pasted under Build decisions
+- [ ] Refusal tests: done in SQL as role anon (all refused, see docs/supabase-setup.md §9); repeat over REST with the publishable key and through the live endpoints after deploy
 - [ ] Local test pass — full walkthrough of every view in both languages
 - [ ] Acceptance criteria pass — verify every criterion in spec Section "Acceptance Criteria" before deploy
 - [ ] Builder: add RESEND_API_KEY in Netlify when Resend is ready (secret)
@@ -43,6 +41,13 @@ Session 1: First Session Setup (docs/ created); paused the DMA Supabase project 
 [Rule: completed items leave this list and are absorbed into Current state. This list only shrinks.]
 
 ## Build decisions
+- Function routes: /api/tree (GET), /api/reserve, /api/manage, /api/pledge (POST JSON). Shared code in netlify/lib/.
+- Fill-time check: the form sends `t` = ms since it opened; honeypot field name `website`. Bot → 200 with a fake token, nothing written.
+- Token: 32 random bytes base64url (256 bit); stored as SHA-256 hex. manage takes the token in the POST body, never in a query string.
+- Release runs in the DB function release_reservation (one transaction: releases row + clear reservation), callable by service_role only.
+- Deadline and release cut-off compared as dates in Europe/Berlin (reserve and delivery change until deadline inclusive; release until release_until inclusive).
+- Confirmation email text written from spec Section 3 (the prototype sends none); organiser release notice: subject "Wunsch Nr. {code} wurde wieder freigegeben", body gift – name <email>.
+- Tailwind preflight off; the prototype's CSS is the base.
 - Supabase extension connected with no prefix: the browser gets no Supabase variable at all; functions use SUPABASE_DATABASE_URL + SUPABASE_SERVICE_ROLE_KEY.
 - Save points are pushed straight to main (builder confirmed in session 1).
 - campaign is forced to one row by a `singleton` column (unique, check true).
@@ -53,7 +58,8 @@ Session 1: First Session Setup (docs/ created); paused the DMA Supabase project 
 [Rule: one line per decision not in the spec — formats, naming, library picks.]
 
 ## Known issues
-None.
+- manage only finds rows in status `reserved` (access-matrix §6 #4). Once the organiser marks a gift `received`, the donor's personal link shows "Dieser Link ist nicht (mehr) gültig". If that should show the wish read-only instead, the matrix needs revising first.
+- The build container cannot reach *.supabase.co (network policy), so functions are not yet tested end-to-end against the database; test after the first deploy.
 [Rule: bugs, edge cases, deferred fixes. One line each. Remove when resolved.]
 
 ## Backlog
