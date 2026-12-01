@@ -101,7 +101,10 @@ const wishes = data.map((r) => {
   return { code, gift: r[C.gift], gift_en: r[C.en], gender: gender(r[C.g]), age: age === '' ? null : Number(age), hint: r[C.hint] };
 });
 
+export const seedData = { campaign, wishes };
+
 // ---- SQL ----
+if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
 const keys = Object.keys(campaign);
 let sql = 'begin;\n';
 sql += `insert into public.campaign (${keys.join(', ')})\nvalues (${keys.map((k) => q(campaign[k])).join(',\n  ')})\n`;
@@ -112,3 +115,4 @@ sql += '\non conflict (code) do update set gift = excluded.gift, gift_en = exclu
 sql += 'commit;\n';
 process.stdout.write(sql);
 process.stderr.write(`campaign: ${keys.length} fields · wishes: ${wishes.length}\n`);
+}

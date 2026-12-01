@@ -1,13 +1,164 @@
 <!doctype html>
 <html lang="de">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="robots" content="noindex" />
-    <title>Weihnachtswunsch</title>
-  </head>
-  <body style="margin:0;background:#0a1c17">
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Weihnachtswunsch</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<canvas id="snow"></canvas>
+<div class="wrap">
+  <div class="top">
+    <div class="brand">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2l2.2 4.6 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5L8.8 7.3l5-.7z" fill="#e6b450"/><path d="M16 12l-9 16h18z" fill="#2b7352"/><rect x="14" y="27" width="4" height="4" fill="#8b5a2b"/></svg>
+      <div class="brandtxt"><span>Wishing Tree</span><div class="toporg" id="topOrg" hidden></div></div>
+    </div>
+    <div class="topright"><div class="langsw" id="langSw" role="group" aria-label="Language"><button data-l="en">EN</button><button data-l="de">DE</button></div>
+      <div class="countdown" aria-label="Countdown to Christmas">
+        <div class="cd-box"><b id="cd-d">–</b><span>days</span></div>
+        <div class="cd-box"><b id="cd-h">–</b><span>hrs</span></div>
+        <div class="cd-box"><b id="cd-m">–</b><span>min</span></div>
+        <div class="cd-t">until<br>Christmas</div>
+      </div>
+    </div>
+  </div>
+  <div id="banner" class="banner" hidden></div>
+
+  <!-- PARTICIPANT VIEW -->
+  <section id="v-tree">
+    <div class="hero2">
+      <div class="eyebrow" id="h-eyebrow" hidden>Wishing Tree</div>
+      <h1 id="h-title">Every tag – a <em>child's wish</em>.</h1>
+      <p id="h-text">Pick a wish from the tree, reserve it – and give a child a Christmas to remember.</p>
+      <p class="indep" id="h-indep" hidden></p>
+    </div>
+
+    <div class="treewrap" id="wishtree">
+    <div class="viewtoggle" id="viewtoggle">
+      <button data-m="tree" class="on">🎄 Tree</button>
+      <button data-m="list">☰ List</button>
+    </div>
+    <aside class="rail" id="rail">
+      <ol class="rail-steps">
+        <li><i>1</i><div><b>Pick &amp; reserve a wish</b><span>Tap a wish on the tree</span></div></li>
+        <li><i>2</i><div><b>Buy &amp; wrap</b><span>Number on the box</span></div></li>
+        <li><i>3</i><div><b>Send or bring</b><span id="railDl">Before the deadline</span></div></li>
+      </ol>
+    </aside>
+    <div class="treezone">
+      <div class="rail-prog tree-prog">
+        <div class="rp-num"><b id="s-res">0</b><span> / <b id="s-total">0</b></span></div>
+        <div class="rp-l">wishes granted</div>
+        <div class="bar"><i id="s-bar"></i></div>
+        <div class="filter" id="legend">
+          <span><i class="dot" style="background:var(--paper)"></i>Open – tap &amp; reserve</span>
+          <span><i class="dot" style="background:var(--gold)"></i>Already granted</span>
+          <span id="lg-sym"><i class="dot" style="background:var(--sym)"></i>Money donation</span>
+        </div>
+      </div>
+      <div class="tree" id="tree">
+        <svg class="bg" viewBox="0 0 1000 1060" aria-hidden="true">
+          <defs>
+            <radialGradient id="halo" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffe7a3" stop-opacity=".55"/><stop offset="1" stop-color="#ffe7a3" stop-opacity="0"/></radialGradient>
+            <linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#1b4a37"/><stop offset=".5" stop-color="#2b7352"/><stop offset="1" stop-color="#18402f"/></linearGradient>
+            <linearGradient id="g2" x1="0" x2="1"><stop offset="0" stop-color="#173f2f"/><stop offset=".5" stop-color="#256647"/><stop offset="1" stop-color="#143829"/></linearGradient>
+            <linearGradient id="g3" x1="0" x2="1"><stop offset="0" stop-color="#123426"/><stop offset=".5" stop-color="#1f5a41"/><stop offset="1" stop-color="#102e22"/></linearGradient>
+            <radialGradient id="ground" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffffff" stop-opacity=".16"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+          </defs>
+          <ellipse cx="500" cy="985" rx="440" ry="48" fill="url(#ground)"/>
+          <rect x="465" y="880" width="70" height="100" rx="8" fill="#5b3a22"/>
+          <rect x="465" y="880" width="22" height="100" fill="#734a2c"/>
+          <path d="M500 400 L60 910 Q280 862 500 890 Q720 862 940 910 Z" fill="url(#g3)"/>
+          <path d="M500 235 L160 655 Q330 618 500 640 Q670 618 840 655 Z" fill="url(#g2)"/>
+          <path d="M500 112 L270 415 Q385 388 500 404 Q615 388 730 415 Z" fill="url(#g1)"/>
+          <g id="lights"></g>
+          <circle cx="500" cy="100" r="95" fill="url(#halo)" class="starglow"/>
+          <path d="M500 50 l14.7 30 33 4.8 -23.9 23.3 5.6 32.9 -29.4 -15.5 -29.4 15.5 5.6 -32.9 -23.9 -23.3 33 -4.8z" fill="#f2c45e" stroke="#fff3c9" stroke-width="3"/>
+          <g>
+            <rect x="300" y="925" width="110" height="80" rx="6" fill="#c63d3a"/><rect x="348" y="925" width="14" height="80" fill="#e6b450"/><rect x="300" y="955" width="110" height="12" fill="#e6b450"/>
+            <path d="M355 925 q-30 -30 -40 -6 q20 10 40 6 q30 -30 40 -6 q-20 10 -40 6" fill="#e6b450"/>
+            <rect x="590" y="940" width="90" height="65" rx="6" fill="#f8f1e4"/><rect x="628" y="940" width="12" height="65" fill="#2b7352"/><rect x="590" y="964" width="90" height="10" fill="#2b7352"/>
+            <rect x="690" y="960" width="70" height="45" rx="6" fill="#e6b450"/><rect x="720" y="960" width="10" height="45" fill="#c63d3a"/>
+            <rect x="230" y="962" width="62" height="43" rx="6" fill="#2b7352"/><rect x="256" y="962" width="10" height="43" fill="#f8f1e4"/>
+          </g>
+        </svg>
+        <div id="tags"></div>
+      </div>
+      <div class="list" id="list" hidden></div>
+      <p class="treenote" id="treeNote" hidden></p>
+      <div class="alldone" id="allDone" hidden></div>
+
+      <div class="empty" id="empty" hidden></div>
+    </div>
+    </div>
+
+    <section class="bg-sec" id="purpose">
+      <div class="panel howto" id="howto">
+        <div class="eyebrow">How it works</div>
+        <h3>Three steps to a smile</h3>
+        <ol class="steps illus">
+          <li><div class="ill"><svg viewBox="0 0 120 100" aria-hidden="true"><path d="M60 6v14" stroke="#e6b450" stroke-width="2"/><path d="M38 30l10-10h24l10 10v58a4 4 0 0 1-4 4H42a4 4 0 0 1-4-4z" fill="#fbf6ec"/><circle cx="60" cy="30" r="4" fill="#17402f"/><rect x="47" y="42" width="26" height="5" rx="2.5" fill="#c63d3a"/><rect x="45" y="52" width="30" height="4" rx="2" fill="#cdbfa6"/><path d="M38 84h44v4a4 4 0 0 1-4 4H42a4 4 0 0 1-4-4z" fill="#c63d3a"/><circle cx="80" cy="70" r="14" fill="#17402f"/><path d="M73 70l5 5 9-10" stroke="#f8f1e4" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <div id="step1"><b>Pick &amp; reserve a wish.</b> Pick a wish you would like to buy and reserve it, so nobody else can take it.</div></li>
+          <li><div class="ill"><svg viewBox="0 0 120 100" aria-hidden="true"><rect x="28" y="40" width="64" height="50" rx="5" fill="#c63d3a"/><rect x="24" y="30" width="72" height="14" rx="4" fill="#a92f2d"/><rect x="55" y="30" width="10" height="60" fill="#e6b450"/><path d="M60 30c-10-16-26-12-20-2 4 6 20 2 20 2zm0 0c10-16 26-12 20-2-4 6-20 2-20 2z" fill="#e6b450"/><rect x="70" y="62" width="30" height="18" rx="3" fill="#fbf6ec" transform="rotate(-8 85 71)"/><text x="85" y="75" font-size="9" font-weight="700" fill="#c63d3a" text-anchor="middle" font-family="DM Sans,sans-serif" transform="rotate(-8 85 71)">No. 7</text></svg></div>
+            <div id="step2"><b>Buy &amp; wrap the gift.</b></div></li>
+          <li><div class="ill"><svg viewBox="0 0 120 100" aria-hidden="true"><path d="M10 44h22M16 56h16M22 68h10" stroke="#e6b450" stroke-width="3" stroke-linecap="round"/><path d="M40 38l30-12 34 12v38l-34 12-30-12z" fill="#c9a26a"/><path d="M40 38l30 12 34-12" fill="none" stroke="#a9834d" stroke-width="2"/><path d="M70 50v38" stroke="#a9834d" stroke-width="2"/><path d="M52 33l34 12v10l-6 2V47L46 35z" fill="#e6b450"/><rect x="76" y="60" width="22" height="13" rx="2" fill="#fbf6ec" transform="rotate(-18 87 66)"/><text x="87" y="69" font-size="7" font-weight="700" fill="#c63d3a" text-anchor="middle" font-family="DM Sans,sans-serif" transform="rotate(-18 87 66)">No. 7</text></svg></div>
+            <div id="step3"><b>Send or bring it.</b></div></li>
+        </ol>
+        <div class="info" id="p-info"></div>
+      </div>
+      <div class="bg-head"><div class="eyebrow">Background</div><h2 class="serif">Why – and who it's for</h2></div>
+      <div class="purpose">
+        <div class="panel">
+          <div class="eyebrow">Who we're collecting for</div>
+          <h3 id="fw-title"></h3>
+          <div id="fw-text" class="rich"></div>
+          <p class="fw-more" id="fw-more" hidden></p>
+          <div class="info" id="fw-info" hidden></div>
+        </div>
+        <div class="panel">
+          <div class="eyebrow">Personal</div>
+          <h3>Why I'm doing this</h3>
+          <p id="p-text"></p>
+          <p class="thanks" id="p-thanks"></p>
+        </div>
+      </div>
+      <div id="donate" hidden></div>
+      <div class="panel wrapsec">
+        <div class="eyebrow">Gift wrapping tips</div>
+        <h3>Wrap it with care – for the child and the planet</h3>
+        <div class="tips">
+          <div class="tip"><span>🧣</span><b>Reuse what you have</b><p>A scarf, a tea towel, fabric scraps (furoshiki style) or the pages of a nice magazine make beautiful wrapping – and give old things a second life.</p></div>
+          <div class="tip"><span>📜</span><b>Paper, not plastic</b><p>Choose recycled kraft paper or old maps and skip glitter and foil – they can't be recycled. Tie it with string or use paper tape.</p></div>
+          <div class="tip"><span>🏷️</span><b>Label it clearly</b><p>Write the wish number and “Wishing Tree 2026” clearly on the outside of the wrapped gift – but not what's inside. That's how every gift finds the right child.</p></div>
+          <div class="tip"><span>🧸</span><b>Safe for little ones</b><p>Choose age-appropriate toys with the CE mark – and no small parts for the youngest children.</p></div>
+          <div class="tip"><span>🔋</span><b>Ready to play</b><p>If a toy needs batteries, add them. Nothing is sadder than a gift that can't be used on Christmas Eve.</p></div>
+          <div class="tip"><span>📦</span><b>Ship smart</b><p>Reuse a box, fill gaps with paper instead of bubble wrap – or bundle your parcel with friends or colleagues.</p></div>
+        </div>
+      </div>
+    </section>
+    <div class="faq" id="faq">
+      <div class="eyebrow">Questions &amp; answers</div>
+      <h3 class="serif">Good to know</h3>
+      <div id="faqList"></div>
+    </div>
+    <div class="onlinedonate" id="onlinedonate" hidden></div>
+    <div class="contactcta" id="contactCta">
+      <p id="cta-text">Do you have any questions? Feel free to get in touch by email <a href="mailto:anikalerch@greenfriend.org">anikalerch@greenfriend.org</a>, by phone <a href="tel:+31619523678">+31 6 1952 3678</a> or via WhatsApp <a href="https://wa.me/4915170052217" target="_blank" rel="noopener">+49 151 7005 2217</a>.</p>
+    </div>
+    <footer class="sitefoot" id="siteFoot"><span id="footWho">Wishing Tree – a private initiative by Anika Lerch · Contact: <a href="mailto:anikalerch@greenfriend.org">anikalerch@greenfriend.org</a></span> · <a href="#" data-priv id="footPriv">Privacy</a></footer>
+  </section>
+
+</div>
+
+<button class="musicbtn" id="musicBtn" aria-pressed="false" aria-label="Music"><span class="note">♪</span><span class="eq"><i></i><i></i><i></i></span><span id="musicLbl">Music</span></button>
+<div class="scrim" id="scrim"><div class="modal" id="modal"></div></div>
+<div class="scrim privscrim" id="privScrim"><div class="modal" id="privModal"></div></div>
+<div class="toast" id="toast"></div>
+
+<div id="root" hidden></div>
+<script type="module" src="/src/main.jsx"></script>
+</body>
 </html>

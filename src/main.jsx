@@ -1,9 +1,13 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { createRoot } from 'react-dom/client';
 import './index.css';
+import './prototype.css';
+import { startApp } from './app.js';
 
-// Build in progress: the page itself (from docs/reference/prototype.html) comes next.
+// The page markup lives in index.html and is driven by the prototype's own rendering code
+// (src/app.js); React is the entry shell that starts it once.
 function App() {
+  useEffect(() => { startApp(); }, []);
   return null;
 }
 
