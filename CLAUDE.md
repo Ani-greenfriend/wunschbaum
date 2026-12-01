@@ -37,8 +37,8 @@ Deployment: GitHub push to main → Netlify auto-deploys. You do NOT connect to 
 docs/reference/prototype.html, ui-text-de-en.md, copy-de-en.md and screenshots/ define look, copy and behaviour. Copy and functionality must be EXACTLY as in the prototype: never reword, shorten, add, remove or reorder anything. Reuse its CSS, SVG, tree layout function, music code and strings. Do not reuse its data layer (window.claude storage, demo data, ⚙ organiser menu, wizard, manage views). The only allowed differences are listed in docs/reference/README.md. Before marking any screen done, screenshot the build at 1360 px and 390 px in DE and EN and compare side by side with docs/reference/screenshots, and diff the rendered text against ui-text-de-en.md.
 
 ## Arms
-Email — user-triggered — netlify/functions/reserve — after a reservation is written → the donor, in the page language (content per spec Section 3). netlify/functions/manage — after a donor releases → the organiser, one short line "Wunsch Nr. {code} wurde wieder freigegeben" with name/email. If RESEND_API_KEY is absent: send nothing, email_status = 'skipped'.
-Export — browser only — one-page A4 PDF label: top-left "Betreff/Reference: Wishing Tree 2026" + "Nr./No. {code}", thin divider, bottom-right "Empfänger/Recipient" + Friedensdorf address (campaign address_direct); never the gift (spec Section 3, docs/reference/label-example-DE.pdf).
+Email — SWITCHED OFF for the 2026 launch (decision 1 Dec 2026): no confirmation email; the donor downloads the confirmation PDF instead (spec "Confirmation PDF instead of a confirmation email"). The Resend code path may stay behind RESEND_API_KEY. netlify/functions/manage — after a donor releases → the organiser, one short line "Wunsch Nr. {code} wurde wieder freigegeben" with name/email. If RESEND_API_KEY is absent: send nothing, email_status = 'skipped'.
+Export — browser only — one-page A4 confirmation PDF (reservation details on top, docs/reference/confirmation-*.pdf); only for postal delivery the cut-out label below: top-left "Betreff/Reference: Wishing Tree 2026" + "Nr./No. {code}", thin divider, bottom-right "Empfänger/Recipient" + Friedensdorf address (campaign address_direct); never the gift (spec Section 3, docs/reference/label-example-DE.pdf).
 
 ## Environment Variables
 VITE_SUPABASE_URL, VITE_SUPABASE_ANON_KEY — written by the Supabase extension — browser — public (value = publishable key `sb_publishable_…`); not used for table access.
@@ -53,7 +53,7 @@ Every schema, policy, trigger and function change goes through `apply_migration`
 
 Build this schema — authoritative until docs/supabase-setup.md exists (every table also gets created_by → profiles.id nullable, created_at, updated_by, updated_at):
 campaign (one row): org_name, org_url, organiser_name, organiser_email, organiser_phone, organiser_whatsapp, title_en, title_de, label_name_de, label_name_en, why_en, why_de, for_whom_en, for_whom_de, deadline, release_until, budget_label, address_organiser, address_direct, bank_details, payment_reference_en, payment_reference_de, status
-wishes: code (unique, 3 digits), gift (DE), gift_en (EN), gender (girl/boy/null), age, hint, status
+wishes: code (unique, 3 digits), gift (DE), gift_en (EN), gender (girl/boy/null), age, hint, link (nullable, inspiration URL, opens in a new tab), status
 reservations: wish_id (FK wishes), donor_name, donor_email, consent_at, delivery ('organiser'/'direct'), lang ('de'/'en'), status ('reserved'/'received'/'released', default 'reserved'), manage_token_hash (unique), email_status ('sent'/'failed'/'skipped') + email_error; partial unique index on wish_id where status <> 'released'
 pledges: donor_name, donor_email, consent_at, status
 releases: wish_id (FK wishes), code, gift, donor_name, donor_email, delivery, released_at, seen (default false) — written by `manage` before a donor's release clears the reservation
@@ -93,7 +93,7 @@ No brand skill. The prototype's CSS custom properties are the brand: night green
 - Countdown to 25 Dec 00:00 local time (next year after 26 Dec); step 3 shows "(noch x Tage)" until the deadline 22 Dec 2026.
 - Budget "max. €20–30" everywhere. Label text in the confirmation "Nr. {code}" / "No. {code}" + "Wishing Tree 2026", no copy button — the gift is never on a label, in the PDF or in the copy text.
 - Confirmation has exactly three steps; no "on its way", no calendar reminder, no tracking field, nothing inside the gift.
-- Release: button at the bottom (small "until 20 December" line below it) opens "Bist du sicher?"; allowed while today ≤ release_until (20 Dec 2026), hidden afterwards; the function refuses too.
+- Release: button at the bottom opens "Bist du sicher?"; allowed while today ≤ release_until (20 Dec 2026), hidden afterwards; the function refuses too.
 - Delivery: "organiser" = hand-over in person to Anika (Bert Haanstrakade 132, 1087DN Amsterdam) or "direct" = post to Friedensdorf International, Lanterstraße 21, 46539 Dinslaken (collection point); "Doch lieber …?" / "Would you rather …?" switches it on the same row.
 - Privacy: short notice overlay (spec "Footer and privacy short info") opened from the footer and from the link in every consent line; the open form stays intact. Wish pop-up shows "Zum Schutz der Kinder ohne Namen – nur mit Nummer."
 - Payment reference and label name: "Wishing Tree 2026" on both the DE and EN page. Donation reports carry no amount; repeats count.
