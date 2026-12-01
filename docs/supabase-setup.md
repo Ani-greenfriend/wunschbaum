@@ -130,7 +130,7 @@ Verified in Netlify (project wishing-tree-2026) on 1 Dec 2026 — the Supabase e
 - SUPABASE_JWT_SECRET — written by the extension — not used (no Auth)
 Added by hand: EMAIL_FROM, EMAIL_REPLY_TO, PUBLIC_SITE_URL (https://wishing-tree-2026.netlify.app). Still missing: RESEND_API_KEY (when greenfriend.org is verified in Resend).
 No VITE_ Supabase variables: the frontend talks only to /.netlify/functions/*.
-Key format (sb_ vs eyJ): to be confirmed by the builder.
+Key format: legacy JWT keys (`eyJ…`) — the extension wrote the legacy service_role/anon keys. Works; rotating to the new `sb_secret_…` key is on the Backlog. No publishable key pasted by hand: the browser uses no Supabase key.
 
 ## 9. Notes and flags
 

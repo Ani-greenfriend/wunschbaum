@@ -37,7 +37,7 @@ Session 1: First Session Setup (docs/ created); paused the DMA Supabase project 
 - [ ] Refusal tests: every `no` in access-matrix.md tried through the public endpoints and direct REST with the publishable key; results pasted under Build decisions
 - [ ] Local test pass — full walkthrough of every view in both languages
 - [ ] Acceptance criteria pass — verify every criterion in spec Section "Acceptance Criteria" before deploy
-- [ ] Builder: check whether SUPABASE_SERVICE_ROLE_KEY starts with `sb_` or `eyJ` (if `eyJ`: add "rotate the secret key" to the Backlog); add RESEND_API_KEY when Resend is ready
+- [ ] Builder: add RESEND_API_KEY in Netlify when Resend is ready (secret)
 - [ ] Builder: turn off Netlify "Visitor access" (password lock) on wishing-tree-2026 before going public
 - [ ] Push to main → Netlify auto-deploys; share the live link
 [Rule: completed items leave this list and are absorbed into Current state. This list only shrinks.]
@@ -57,6 +57,7 @@ None.
 [Rule: bugs, edge cases, deferred fixes. One line each. Remove when resolved.]
 
 ## Backlog
+- Rotate the secret key: the Netlify Supabase extension wrote legacy JWT keys (`eyJ…`). What it would take: in Supabase → Project Settings → API Keys create a secret key (`sb_secret_…`), put it into SUPABASE_SERVICE_ROLE_KEY in Netlify, redeploy, then disable the legacy keys.
 - Tool B, organiser management (tracking, received status, wish upload, text editing, donor email list, CSV export) — separate tool, specced after Tool A is live
 - Other campaigns/organisers; symbolic gifts with amounts; online payment; donor accounts — out of scope v1.1
 - On-its-way status, tracking numbers, calendar reminders, automatic reminder/organiser emails — removed by the organiser
