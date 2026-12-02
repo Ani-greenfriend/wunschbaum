@@ -64,7 +64,7 @@ Session 3 (this one, on branch `dev`): reconciled another stray main upload, bui
 - Confirmation email text written from spec Section 3 (the prototype sends none); organiser release notice: subject "Wunsch Nr. {code} wurde wieder freigegeben", body gift – name <email>.
 - Tailwind preflight off; the prototype's CSS is the base.
 - Supabase extension connected with no prefix: the browser gets no Supabase variable at all; functions use SUPABASE_DATABASE_URL + SUPABASE_SERVICE_ROLE_KEY.
-- Save points are pushed straight to main (builder confirmed in session 1).
+- Save points go to `dev` (changed session 3 per the builder's instruction, superseding session 1's "straight to main"). After each save point, tell the builder to check the Netlify Previews tab (or enable branch deploys for `dev` under Project configuration → Build & deploy if nothing shows there yet) before anything merges to `main`.
 - campaign is forced to one row by a `singleton` column (unique, check true).
 - Phone and WhatsApp are stored as display text; tel:/wa.me links are built from the digits.
 - address_direct and bank_details store their lines separated by newlines (as in the prototype).
