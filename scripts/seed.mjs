@@ -86,7 +86,7 @@ const col = (n) => {
   if (i < 0) throw new Error(`wishes.csv: missing column ${n}`);
   return i;
 };
-const C = { nr: col('Nr'), gift: col('Wunsch'), en: col('Wish (EN)'), g: col('Geschlecht'), age: col('Alter'), hint: col('Hinweis') };
+const C = { nr: col('Nr'), gift: col('Wunsch'), en: col('Wish (EN)'), g: col('Geschlecht'), age: col('Alter'), hint: col('Hinweis'), link: col('Link (Inspiration)') };
 const gender = (v) => {
   const s = v.trim().toLowerCase();
   if (['mädchen', 'w', 'girl'].includes(s)) return 'girl';
@@ -98,7 +98,8 @@ const wishes = data.map((r) => {
   const code = r[C.nr].trim().padStart(3, '0');
   if (!/^\d{3}$/.test(code)) throw new Error(`wishes.csv: bad Nr "${r[C.nr]}"`);
   const age = r[C.age].trim();
-  return { code, gift: r[C.gift], gift_en: r[C.en], gender: gender(r[C.g]), age: age === '' ? null : Number(age), hint: r[C.hint] };
+  const link = r[C.link].trim();
+  return { code, gift: r[C.gift], gift_en: r[C.en], gender: gender(r[C.g]), age: age === '' ? null : Number(age), hint: r[C.hint], link: link === '' ? null : link };
 });
 
 export const seedData = { campaign, wishes };
@@ -109,9 +110,9 @@ const keys = Object.keys(campaign);
 let sql = 'begin;\n';
 sql += `insert into public.campaign (${keys.join(', ')})\nvalues (${keys.map((k) => q(campaign[k])).join(',\n  ')})\n`;
 sql += `on conflict (singleton) do update set ${keys.map((k) => `${k} = excluded.${k}`).join(', ')};\n`;
-sql += 'insert into public.wishes (code, gift, gift_en, gender, age, hint) values\n';
-sql += wishes.map((w) => `  (${q(w.code)}, ${q(w.gift)}, ${q(w.gift_en)}, ${q(w.gender)}, ${w.age ?? 'null'}, ${q(w.hint)})`).join(',\n');
-sql += '\non conflict (code) do update set gift = excluded.gift, gift_en = excluded.gift_en, gender = excluded.gender, age = excluded.age, hint = excluded.hint;\n';
+sql += 'insert into public.wishes (code, gift, gift_en, gender, age, hint, link) values\n';
+sql += wishes.map((w) => `  (${q(w.code)}, ${q(w.gift)}, ${q(w.gift_en)}, ${q(w.gender)}, ${w.age ?? 'null'}, ${q(w.hint)}, ${q(w.link)})`).join(',\n');
+sql += '\non conflict (code) do update set gift = excluded.gift, gift_en = excluded.gift_en, gender = excluded.gender, age = excluded.age, hint = excluded.hint, link = excluded.link;\n';
 sql += 'commit;\n';
 process.stdout.write(sql);
 process.stderr.write(`campaign: ${keys.length} fields · wishes: ${wishes.length}\n`);

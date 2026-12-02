@@ -44,6 +44,7 @@ Every table also has: `created_by uuid → profiles.id` (nullable), `created_at 
 | gender | text | check in ('girl','boy') or null |
 | age | integer | check 0–30, nullable |
 | hint | text | nullable, never public |
+| link | text | nullable; gift-idea URL, inspiration only, shown to anon via `tree` (added 2 Dec 2026) |
 | status | text | not null, default 'active' |
 
 ### reservations
@@ -146,6 +147,8 @@ Key format: legacy JWT keys (`eyJ…`) — the extension wrote the legacy servic
 
 - 1 Dec 2026: organiser's live test rows (2 reservations, 1 release, 1 pledge, 18:16–18:20 UTC) deleted via execute_sql (data fix); tables empty, 41 wishes.
 
+- Release-token security re-check 2 Dec 2026, per the builder's request. The build container's network policy still blocks `*.netlify.app` and `*.supabase.co` directly (confirmed again via verbose curl: `CONNECT tunnel failed, response 403`), so the real HTTP endpoint couldn't be curled from here — tested the equivalent property directly against the database instead: (1) `select grantee from information_schema.role_routine_grants where routine_name='release_reservation'` → only `service_role`/`postgres`, never `anon`/`authenticated`/`public`; (2) created one throwaway test reservation (donor "Security Test", deleted again immediately after), called `release_reservation` with a wrong/guessed token hash first → `P0002 not_found`, nothing changed; then with the correct token hash → released normally (releases row written, reservation cleared); test reservation and its releases row deleted afterward, tables back to empty. Confirms: only the exact token a donor holds can ever release their reservation, and the function is unreachable to anon even with a correct guess if called any other way than through `manage`. Still recommended: once the site is live, repeat the same wrong/correct-token check as an actual `curl` against `/api/manage` from a machine that can reach the internet (release is a POST with `{"token":"...","action":"release"}`; a wrong token should come back 404 `invalid_link`).
+
 ## 10. Change log
 
 | Date | Migration file | What |
@@ -154,3 +157,5 @@ Key format: legacy JWT keys (`eyJ…`) — the extension wrote the legacy servic
 | 2026-12-01 | (data, scripts/seed.mjs) | campaign row + 41 wishes seeded |
 | 2026-12-01 | 20261201160000_release_reservation_fn.sql | release_reservation(p_token_hash) for the manage function; service_role only |
 | 2026-12-01 | 20261201183000_restore_pledges_name.sql | dashboard rename pledges → "Spende" (18:19) broke tree and pledge; name restored, description kept as table comment |
+| 2026-12-02 | 20261202075133_add_wishes_link_column.sql | wishes gains `link` (nullable, gift-idea URL) — spec v1.2's "Gift idea links" |
+| 2026-12-02 | (data, scripts/seed.mjs) | wishes re-seeded with each row's link; campaign re-seeded with corrected org_name ("Friedensdorf International", was "Friedensdorf Oberhausen") and other copy-de-en.md text |

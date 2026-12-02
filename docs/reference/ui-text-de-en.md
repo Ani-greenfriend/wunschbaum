@@ -12,7 +12,7 @@ Captured from `prototype.html` with the real 41 wishes (three marked as taken fo
 
 ```
 Wunschbaum
-für das Friedensdorf Oberhausen
+für das Friedensdorf International
 EN
 DE
 23
@@ -25,7 +25,7 @@ bis
 Weihnachten
 Jeder Anhänger – ein Kinderwunsch.
 
-Suche dir einen Wunschanhänger aus, besorg das Geschenk und schick es auf die Reise – für einen kleinen Glücksmoment im Friedensdorf Oberhausen. So funktioniert's ↓
+Suche dir einen Wunschanhänger aus, besorg das Geschenk und schick es auf die Reise – für einen kleinen Glücksmoment im Friedensdorf International. So funktioniert's ↓
 
 🎄 Baum
 ☰ Liste
@@ -167,14 +167,14 @@ Drei Schritte zu einem Lächeln
 Wunsch aussuchen & reservieren. Suche dir einen Wunsch aus, den du gern erfüllen möchtest, und reserviere ihn, damit ihn niemand anderes nimmt. Ein Tipp auf den Wunsch zeigt eine Geschenkidee – die Links sind nur Inspiration.
 🎄 Zum Baum ↑
 No. 7
-Geschenk kaufen & einpacken. Besorge das Geschenk für max. €20–30, packe es schön ein und schreibe die Wunschnummer gut sichtbar auf das Geschenkpapier. Wenn du magst, schreib dem Kind noch ein paar Weihnachtsgrüße dazu.
+Geschenk kaufen & einpacken. Besorge das Geschenk für max. €20–30, packe es ein – am besten in eine Geschenktüte statt Papier – und schreibe die Wunschnummer gut sichtbar darauf. Wenn du magst, schreib dem Kind noch ein paar Weihnachtsgrüße dazu.
 No. 7
 Schicken oder bringen. Gib das eingepackte Geschenk persönlich bei Anika ab – oder schick es direkt an das Friedensdorf: packe es in einen Versandkarton und schreibe „Wishing Tree 2026“ auf das Paket. Es muss bis 22. Dezember ankommen (noch 22 Tage).
 Zwei Wege zum Ziel
 Option A – Zu Anika Lerch bringen
-Übergib es persönlich an Anika Lerch – alle Geschenke werden dann gesammelt zu Friedensdorf Oberhausen gebracht.
+Übergib es persönlich an Anika Lerch – alle Geschenke werden dann gesammelt zu Friedensdorf International gebracht.
 Bert Haanstrakade 132, 1087DN Amsterdam
-Option B – Direkt an Friedensdorf Oberhausen schicken
+Option B – Direkt an Friedensdorf International schicken
 Schick es direkt an ihre Adresse – ideal, wenn du nicht in der Nähe wohnst.
 Friedensdorf International
 Lanterstraße 21
@@ -182,7 +182,7 @@ Lanterstraße 21
 HINTERGRUND
 Warum – und für wen
 FÜR WEN WIR SAMMELN
-Friedensdorf Oberhausen
+Friedensdorf International
 
 Seit 1967 hilft das Friedensdorf verletzten und kranken Kindern aus Kriegs- und Krisengebieten durch medizinische Behandlungen hier in Europa, weil die Strukturen vor Ort fehlen oder die Leistungen für die Familien unbezahlbar sind.
 
@@ -206,7 +206,7 @@ Danke für Eure Teilnahme, Anika
 LIEBER GELD SPENDEN?
 Keine Zeit zum Geschenke kaufen?
 
-Du kannst auch direkt an Friedensdorf Oberhausen spenden. Jeder Betrag hilft.*
+Du kannst auch direkt an Friedensdorf International spenden. Jeder Betrag hilft.*
 
 💛 2 Spenden bisher (laut Angaben der Spender:innen)
 Aktion Friedensdorf e.V.
@@ -219,7 +219,7 @@ Wishing Tree 2026
 Kopieren
 ✓ Ich habe gespendet
 
-* Eine private Initiative von Anika Lerch gemeinsam mit dem Friedensdorf Oberhausen. Alle Spenden gehen direkt an das Friedensdorf Oberhausen.
+* Eine private Initiative von Anika Lerch gemeinsam mit dem Friedensdorf International. Alle Spenden gehen direkt an das Friedensdorf International.
 
 TIPPS ZUM EINPACKEN
 Mit Liebe verpackt – für das Kind und den Planeten
@@ -257,7 +257,7 @@ FRAGEN & ANTWORTEN
 Gut zu wissen
 Wer bekommt die Geschenke?
 
-Kinder, die von Friedensdorf Oberhausen betreut werden. Die Organisation hat die Wünsche gesammelt und sorgt dafür, dass jedes Geschenk bei den Kindern ankommt. Die Geschenke werden zwischen dem 26. und 29. Dezember übergeben.
+Kinder, die von Friedensdorf International betreut werden. Die Organisation hat die Wünsche gesammelt und sorgt dafür, dass jedes Geschenk bei den Kindern ankommt. Die Geschenke werden zwischen dem 26. und 29. Dezember übergeben.
 
 Warum sehe ich keinen Namen?
 
@@ -269,11 +269,11 @@ Maximal €20–30. Bitte nicht darüber, damit es zwischen den Kindern fair ble
 
 Wie verpacke und beschrifte ich das Geschenk?
 
-Schön einpacken und außen gut sichtbar die Wunschnummer und „Wishing Tree 2026“ draufschreiben – zum Beispiel „Nr. 007 · Wishing Tree 2026“. Bitte nicht draufschreiben, was drin ist.
+Einpacken ist nicht zwingend nötig – am besten nutzt du eine Weihnachtstüte, denn die Mitarbeitenden vom Friedensdorf müssen vor der Übergabe prüfen, ob das richtige Geschenk beim richtigen Kind ankommt. Wichtig ist nur: außen gut sichtbar die Wunschnummer und „Wishing Tree 2026“ draufschreiben – zum Beispiel „Nr. 007 · Wishing Tree 2026“. Bitte nicht draufschreiben, was drin ist.
 
 Wann und wohin geht mein Geschenk?
 
-Beim Reservieren wählst du: zu Anika Lerch bringen (Bert Haanstrakade 132, 1087DN Amsterdam), oder direkt an Friedensdorf Oberhausen schicken (Friedensdorf International Lanterstraße 21 46539 Dinslaken). Bitte schick die Geschenke bis 22. Dezember 2026 los.
+Beim Reservieren wählst du: zu Anika Lerch bringen (Bert Haanstrakade 132, 1087DN Amsterdam), oder direkt an Friedensdorf International schicken (Friedensdorf International Lanterstraße 21 46539 Dinslaken). Bitte schick die Geschenke bis 22. Dezember 2026 los.
 
 Warum geht das Paket nach Dinslaken und nicht nach Oberhausen?
 
@@ -281,7 +281,7 @@ In Dinslaken ist die Sammelstelle von Friedensdorf International. Dort kommen al
 
 Ich wohne nicht in der Nähe – kann ich trotzdem mitmachen?
 
-Ja! Wähle beim Reservieren „Direkt an Friedensdorf Oberhausen schicken“ und schick dein Paket an: Friedensdorf International Lanterstraße 21 46539 Dinslaken. Bitte so losschicken, dass es bis 22. Dezember 2026 ankommt.
+Ja! Wähle beim Reservieren „Direkt an Friedensdorf International schicken“ und schick dein Paket an: Friedensdorf International Lanterstraße 21 46539 Dinslaken. Bitte so losschicken, dass es bis 22. Dezember 2026 ankommt.
 
 Kann ich stattdessen Geld spenden?
 
@@ -322,7 +322,7 @@ Ich bin einverstanden, dass meine Angaben für diesen Wunschbaum gespeichert wer
 Wie kommt dein Geschenk an? *
 Zu Anika Lerch bringen
 Bert Haanstrakade 132, 1087DN Amsterdam
-Direkt an Friedensdorf Oberhausen schicken
+Direkt an Friedensdorf International schicken
 Friedensdorf International
 Lanterstraße 21
 46539 Dinslaken
@@ -364,7 +364,7 @@ Bring das eingepackte Geschenk bis 22. Dezember 2026 zu Anika Lerch:
 
 Bert Haanstrakade 132, 1087DN Amsterdam
 
-Doch lieber direkt an Friedensdorf Oberhausen schicken?
+Doch lieber direkt an Friedensdorf International schicken?
 
 Zurück zum Baum Reservierung aufheben
 ```
@@ -395,7 +395,7 @@ Wishing Tree 2026
 3
 Verschicken
 
-Leg das eingepackte Geschenk in einen Versandkarton und schreib Nr. 001 auch auf den Karton. Schick ihn so an Friedensdorf Oberhausen, dass er bis 22. Dezember 2026 ankommt:
+Leg das eingepackte Geschenk in einen Versandkarton und schreib Nr. 001 auch auf den Karton. Schick ihn so an Friedensdorf International, dass er bis 22. Dezember 2026 ankommt:
 
 Friedensdorf International
 Lanterstraße 21
@@ -439,7 +439,7 @@ Anderen Wunsch aussuchen
 ♥ GELDSPENDE
 Lieber Geld spenden?
 
-Keine Zeit zum Geschenke kaufen? Jede Spende geht direkt an Friedensdorf Oberhausen.
+Keine Zeit zum Geschenke kaufen? Jede Spende geht direkt an Friedensdorf International.
 
 SO KANNST DU SPENDEN
 Aktion Friedensdorf e.V.
@@ -471,7 +471,7 @@ Nur, um dein Geschenk dem Kind zuzuordnen, dir eine Erinnerung vor dem Stichtag 
 
 BANKVERBINDUNG
 
-Die angezeigte IBAN gehört Friedensdorf Oberhausen. Wenn du spendest, überweist du direkt dorthin – diese Seite sieht deine Bankdaten nie.
+Die angezeigte IBAN gehört Friedensdorf International. Wenn du spendest, überweist du direkt dorthin – diese Seite sieht deine Bankdaten nie.
 
 WIE LANGE
 
@@ -492,9 +492,9 @@ Du kannst jederzeit fragen, was über dich gespeichert ist, es berichtigen oder 
 Alle Wünsche sind erfüllt. Danke!
 🎉 Alle Wünsche wurden erfüllt!
 
-Ganz herzlichen Dank an alle, die mitgemacht haben. Du kannst das Friedensdorf Oberhausen trotzdem mit einer Spende unterstützen.
+Ganz herzlichen Dank an alle, die mitgemacht haben. Du kannst das Friedensdorf International trotzdem mit einer Spende unterstützen.
 
-♥ An das Friedensdorf Oberhausen spenden
+♥ An das Friedensdorf International spenden
 ```
 
 
@@ -506,7 +506,7 @@ Ganz herzlichen Dank an alle, die mitgemacht haben. Du kannst das Friedensdorf O
 
 ```
 Wishing Tree
-for Friedensdorf Oberhausen
+for Friedensdorf International
 EN
 DE
 23
@@ -519,7 +519,7 @@ until
 Christmas
 Every tag – a child's wish.
 
-Pick a wish, buy the gift and send it – to bring a smile to a child at Friedensdorf Oberhausen. How it works ↓
+Pick a wish, buy the gift and send it – to bring a smile to a child at Friedensdorf International. How it works ↓
 
 🎄 Tree
 ☰ List
@@ -661,14 +661,14 @@ Three steps to a smile
 Pick & reserve a wish. Pick a wish you would like to buy and reserve it, so nobody else can take it. Tap the wish for a gift idea – the links are just inspiration.
 🎄 To the tree ↑
 No. 7
-Buy & wrap the gift. Spend max. €20–30 on the gift, wrap it nicely and write the wish number clearly on the wrapping. If you like, add a few Christmas greetings for the child.
+Buy & wrap the gift. Spend max. €20–30 on the gift, wrap it – ideally in a Christmas gift bag rather than paper – and write the wish number clearly on it. If you like, add a few Christmas greetings for the child.
 No. 7
 Send or bring it. Hand the wrapped gift over in person to Anika – or send it directly to Friedensdorf: put it in a shipping box and write “Wishing Tree 2026” on the parcel. It needs to arrive by 22 December (22 days left).
 Two ways to get it there
 Option A – Bring it to Anika Lerch
-Hand it over in person to Anika Lerch, who brings all gifts to Friedensdorf Oberhausen together.
+Hand it over in person to Anika Lerch, who brings all gifts to Friedensdorf International together.
 Bert Haanstrakade 132, 1087DN Amsterdam
-Option B – Send it directly to Friedensdorf Oberhausen
+Option B – Send it directly to Friedensdorf International
 Post it straight to their address – ideal if you don't live nearby.
 Friedensdorf International
 Lanterstraße 21
@@ -676,7 +676,7 @@ Lanterstraße 21
 BACKGROUND
 Why – and who it's for
 WHO WE'RE COLLECTING FOR
-Friedensdorf Oberhausen
+Friedensdorf International
 
 Since 1967, Friedensdorf has been helping injured and sick children from war and crisis zones with medical treatment here in Europe, because the structures are missing at home or the treatment is unaffordable for their families.
 
@@ -700,7 +700,7 @@ Thank you for taking part, Anika
 RATHER GIVE MONEY?
 No time for gift shopping?
 
-You can also donate directly to Friedensdorf Oberhausen. Every amount helps.*
+You can also donate directly to Friedensdorf International. Every amount helps.*
 
 💛 2 donations so far (as reported by donors)
 Aktion Friedensdorf e.V.
@@ -713,7 +713,7 @@ Wishing Tree 2026
 Copy
 ✓ I've donated
 
-* A private initiative of Anika Lerch together with Friedensdorf Oberhausen. All donations go directly to Friedensdorf Oberhausen.
+* A private initiative of Anika Lerch together with Friedensdorf International. All donations go directly to Friedensdorf International.
 
 GIFT WRAPPING TIPS
 Wrap it with care – for the child and the planet
@@ -751,7 +751,7 @@ QUESTIONS & ANSWERS
 Good to know
 Who receives the gifts?
 
-Children supported by Friedensdorf Oberhausen. The organisation collected the wishes and makes sure every gift reaches the children. The gifts will be handed over between 26 and 29 December.
+Children supported by Friedensdorf International. The organisation collected the wishes and makes sure every gift reaches the children. The gifts will be handed over between 26 and 29 December.
 
 Why can't I see a name?
 
@@ -763,11 +763,11 @@ Max. €20–30. Please don't go above it, so it stays fair between the children
 
 How do I wrap and label the gift?
 
-Wrap it nicely and write the wish number and "Wishing Tree 2026" clearly on the outside – for example "No. 007 · Wishing Tree 2026". Please don't write what's inside.
+You don't have to wrap it in paper – a Christmas gift bag works just as well, since Friedensdorf's staff need to check before handing it over that the right gift reaches the right child. What matters: write the wish number and "Wishing Tree 2026" clearly on the outside – for example "No. 007 · Wishing Tree 2026". Please don't write what's inside.
 
 When and where does my gift go?
 
-When you reserve, you choose: bring it to Anika Lerch (Bert Haanstrakade 132, 1087DN Amsterdam), or send it directly to Friedensdorf Oberhausen (Friedensdorf International Lanterstraße 21 46539 Dinslaken). Please send the gifts by 22 December 2026.
+When you reserve, you choose: bring it to Anika Lerch (Bert Haanstrakade 132, 1087DN Amsterdam), or send it directly to Friedensdorf International (Friedensdorf International Lanterstraße 21 46539 Dinslaken). Please send the gifts by 22 December 2026.
 
 Why does the parcel go to Dinslaken and not to Oberhausen?
 
@@ -775,7 +775,7 @@ Dinslaken is where Friedensdorf International collects all parcels. From there, 
 
 I'm not nearby – can I still take part?
 
-Yes! When reserving, choose "send it directly to Friedensdorf Oberhausen" and post your package to: Friedensdorf International Lanterstraße 21 46539 Dinslaken. Please send it so it arrives by 22 December 2026.
+Yes! When reserving, choose "send it directly to Friedensdorf International" and post your package to: Friedensdorf International Lanterstraße 21 46539 Dinslaken. Please send it so it arrives by 22 December 2026.
 
 Can I donate money instead?
 
@@ -816,7 +816,7 @@ The organiser may store my name and email for this Wishing Tree, contact me abou
 How will your gift get there? *
 Bring it to Anika Lerch
 Bert Haanstrakade 132, 1087DN Amsterdam
-Send it directly to Friedensdorf Oberhausen
+Send it directly to Friedensdorf International
 Friedensdorf International
 Lanterstraße 21
 46539 Dinslaken
@@ -858,7 +858,7 @@ Bring the wrapped gift to Anika Lerch by 22 December 2026:
 
 Bert Haanstrakade 132, 1087DN Amsterdam
 
-Would you rather send it directly to Friedensdorf Oberhausen?
+Would you rather send it directly to Friedensdorf International?
 
 Back to the tree Release reservation
 ```
@@ -889,7 +889,7 @@ Wishing Tree 2026
 3
 Send it
 
-Put the wrapped gift in a shipping box and write No. 001 on the box as well. Post it to Friedensdorf Oberhausen so it arrives by 22 December 2026:
+Put the wrapped gift in a shipping box and write No. 001 on the box as well. Post it to Friedensdorf International so it arrives by 22 December 2026:
 
 Friedensdorf International
 Lanterstraße 21
@@ -933,7 +933,7 @@ Choose another wish
 ♥ MONEY DONATION
 Rather give money?
 
-No time for gift shopping? A donation of any size goes straight to Friedensdorf Oberhausen.
+No time for gift shopping? A donation of any size goes straight to Friedensdorf International.
 
 HOW TO GIVE
 Aktion Friedensdorf e.V.
@@ -965,7 +965,7 @@ Only to match your gift to the child, to send you one reminder before the deadli
 
 BANK DETAILS
 
-The IBAN shown belongs to Friedensdorf Oberhausen. If you donate, you transfer directly to them – this page never sees your bank details.
+The IBAN shown belongs to Friedensdorf International. If you donate, you transfer directly to them – this page never sees your bank details.
 
 HOW LONG
 
@@ -986,7 +986,7 @@ You can ask at any time what is stored about you, have it corrected or deleted, 
 Every wish has been granted. Thank you!
 🎉 Every wish has been granted!
 
-Thank you so much to everyone who took part. You can still support Friedensdorf Oberhausen with a donation.
+Thank you so much to everyone who took part. You can still support Friedensdorf International with a donation.
 
-♥ Donate to Friedensdorf Oberhausen
+♥ Donate to Friedensdorf International
 ```

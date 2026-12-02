@@ -11,9 +11,9 @@ lines = proto.split('\n')
 def block(a, b):  # 1-based inclusive line numbers of prototype.html
     return '\n'.join(lines[a - 1:b])
 
-css = block(10, 494)  # inside <style> … </style>
-body = block(498, 674)  # inside <body> … before <script>
-js = block(676, 1997)  # inside <script> … </script>
+css = block(10, 499)  # inside <style> … </style>
+body = block(503, 679)  # inside <body> … before <script>
+js = block(681, 2032)  # inside <script> … </script>
 
 def sub(text, old, new, count=1):
     n = text.count(old)
@@ -42,7 +42,7 @@ js = cut(js, '/* ---------- symbolic gift editor (wizard + admin) ---------- */'
 
 js = sub(js, 'const ART_URL = "https://claude.ai/artifact/LhX3WcdN5NRZQLzwCAG8Bx";\n', '')
 js = sub(js, '''  db:null, user:null, me:null, isAdmin:false, canWrite:null, demo:false,''',
-             '''  db:null, user:null, me:"me", isAdmin:false, canWrite:null, demo:false, dl:true, tokens:{}, pledged:false,''')
+             '''  db:null, user:null, me:"me", isAdmin:false, canWrite:null, demo:false, dl:false, tokens:{}, pledged:false,''')
 
 # Data layer: demo data + window.claude boot → Netlify functions.
 DATA = r'''/* ---------- data layer: Netlify functions (/api/tree, /api/reserve, /api/manage, /api/pledge) ---------- */
@@ -69,7 +69,7 @@ let pendingOpen = null;
 function applyTree(d){
   const prev = S.reservations;
   S.campaigns = d.campaign ? [mapCampaign(d.campaign)] : [];
-  S.wishes = (d.wishes||[]).map(w=>({id:w.code, campaignId:"c", code:w.code, gift:w.gift, gift_en:w.gift_en, gender:w.gender||"", age:w.age}));
+  S.wishes = (d.wishes||[]).map(w=>({id:w.code, campaignId:"c", code:w.code, gift:w.gift, gift_en:w.gift_en, gender:w.gender||"", age:w.age, link:w.link||""}));
   const next = {};
   (d.wishes||[]).forEach(w=>{ if(w.taken){ const own=!!S.tokens[w.code]; next[w.code] = {wishId:w.code, by:own?S.me:"x", delivery:(prev[w.code]&&prev[w.code].delivery)||(own?S.tokens[w.code].delivery:null)}; } });
   // a token for a wish that is no longer taken was released elsewhere: forget it
@@ -219,7 +219,6 @@ js = sub(js, '''function loadJsPDF(){
 }''', '''function loadJsPDF(){ return import("jspdf"); }''')
 # canRelease per own reservation as reported by the manage function
 js = sub(js, '''    ${canRelease(c)?`<button class="btn ghost full" id="relBtn2"''', '''    ${ownCanRelease(w,c)?`<button class="btn ghost full" id="relBtn2"''')
-js = sub(js, '''    ${canRelease(c)?`<p class="relrow relbelow">''', '''    ${ownCanRelease(w,c)?`<p class="relrow relbelow">''')
 js = sub(js, 'function successHTML(w,c,again,deliv){', 'function ownCanRelease(w,c){ const t=S.tokens[w.code]; return canRelease(c) && (!t || t.canRelease!==false); }\nfunction successHTML(w,c,again,deliv){')
 
 BIND = r'''  const pb=$("#pdfBtn"); if(pb) pb.onclick=async()=>{
@@ -228,9 +227,9 @@ BIND = r'''  const pb=$("#pdfBtn"); if(pb) pb.onclick=async()=>{
       const d=deliveryOf(c,(S.tokens[w.code]||{}).delivery);
       const buf=await makeLabelPdf(w,c,d);
       const url=URL.createObjectURL(new Blob([buf],{type:"application/pdf"}));
-      const a=document.createElement("a"); a.href=url; a.download=`wishing-tree-label-${w.code}.pdf`; document.body.appendChild(a); a.click(); a.remove();
+      const a=document.createElement("a"); a.href=url; a.download=`wunschbaum-nr-${w.code}.pdf`; document.body.appendChild(a); a.click(); a.remove();
       setTimeout(()=>URL.revokeObjectURL(url), 4000);
-    }catch(e){ toast(L("The label couldn't be created here.","Der Aufkleber konnte hier nicht erstellt werden.")); }
+    }catch(e){ toast(L("The confirmation couldn't be created here.","Die Bestätigung konnte hier nicht erstellt werden.")); }
     pb.disabled=false; pb.textContent=old;
   };
   const tok=()=> (S.tokens[w.code]||{}).token;

@@ -45,9 +45,9 @@ const EXAMPLE_SYM = [
 
 /* ---------- state ---------- */
 const S = {
-  db:null, user:null, me:"me", isAdmin:false, canWrite:null, demo:false, dl:true, tokens:{}, pledged:false,
+  db:null, user:null, me:"me", isAdmin:false, canWrite:null, demo:false, dl:false, tokens:{}, pledged:false,
   campaigns:[], wishes:[], reservations:{}, secrets:{}, pledges:[], contacts:{}, myContact:null,
-  cid: store.get("wb-cid"), lang: store.get("wb-lang") || (/^de/i.test(navigator.language||"")?"de":"en"), view:"tree", mode:"tree", loaded:false
+  cid: store.get("wb-cid"), lang: (()=>{ let q=""; try{ q=(new URLSearchParams(location.search).get("lang")||"").toLowerCase(); }catch(e){} if(q==="de"||q==="en"){ store.set("wb-lang",q); return q; } return store.get("wb-lang") || (/^de/i.test(navigator.language||"")?"de":"en"); })(), view:"tree", mode:"tree", loaded:false
 };
 function L(en,de){ return S.lang==="de" ? de : en; }
 const DEFAULT_PURPOSE_DE = "Für viele Kinder bleibt der Platz unter dem Baum leer. Mit einem persönlichen Geschenk sagen wir: Du wirst gesehen – und dein Wunsch zählt.";
@@ -71,7 +71,7 @@ function applyStatic(){
   h(".purpose .eyebrow","Personal","Persönlich",1); h(".purpose h3","Why I'm doing this","Warum ich das mache",1);
   h(".purpose .eyebrow","Who we're collecting for","Für wen wir sammeln",0);
   h(".howto > .eyebrow","How it works","So funktioniert's"); h(".howto > h3","Three steps to a smile","Drei Schritte zu einem Lächeln");
-  h("#step1","<b>Pick &amp; reserve a wish.</b> Pick a wish you would like to buy and reserve it, so nobody else can take it.<br><a href=\"#wishtree\" class=\"howlink\" data-totree>🎄 To the tree ↑</a>","<b>Wunsch aussuchen &amp; reservieren.</b> Suche dir einen Wunsch aus, den du gern erfüllen möchtest, und reserviere ihn, damit ihn niemand anderes nimmt.<br><a href=\"#wishtree\" class=\"howlink\" data-totree>🎄 Zum Baum ↑</a>");
+  h("#step1","<b>Pick &amp; reserve a wish.</b> Pick a wish you would like to buy and reserve it, so nobody else can take it. Tap the wish for a gift idea – the links are just inspiration.<br><a href=\"#wishtree\" class=\"howlink\" data-totree>🎄 To the tree ↑</a>","<b>Wunsch aussuchen &amp; reservieren.</b> Suche dir einen Wunsch aus, den du gern erfüllen möchtest, und reserviere ihn, damit ihn niemand anderes nimmt. Ein Tipp auf den Wunsch zeigt eine Geschenkidee – die Links sind nur Inspiration.<br><a href=\"#wishtree\" class=\"howlink\" data-totree>🎄 Zum Baum ↑</a>");
   h(".wrapsec > .eyebrow","Gift wrapping tips","Tipps zum Einpacken"); h(".wrapsec > h3","Wrap it with care – for the child and the planet","Mit Liebe verpackt – für das Kind und den Planeten");
   const tips=[
     ["Reuse what you have","A scarf, a tea towel, fabric scraps (furoshiki style) or the pages of a nice magazine make beautiful wrapping – and give old things a second life.","Nimm, was da ist","Ein Schal, ein Geschirrtuch, Stoffreste (Furoshiki-Stil) oder Seiten aus einem schönen Magazin sind tolles Geschenkpapier – und geben alten Dingen ein zweites Leben."],
@@ -113,7 +113,7 @@ let pendingOpen = null;
 function applyTree(d){
   const prev = S.reservations;
   S.campaigns = d.campaign ? [mapCampaign(d.campaign)] : [];
-  S.wishes = (d.wishes||[]).map(w=>({id:w.code, campaignId:"c", code:w.code, gift:w.gift, gift_en:w.gift_en, gender:w.gender||"", age:w.age}));
+  S.wishes = (d.wishes||[]).map(w=>({id:w.code, campaignId:"c", code:w.code, gift:w.gift, gift_en:w.gift_en, gender:w.gender||"", age:w.age, link:w.link||""}));
   const next = {};
   (d.wishes||[]).forEach(w=>{ if(w.taken){ const own=!!S.tokens[w.code]; next[w.code] = {wishId:w.code, by:own?S.me:"x", delivery:(prev[w.code]&&prev[w.code].delivery)||(own?S.tokens[w.code].delivery:null)}; } });
   // a token for a wish that is no longer taken was released elsewhere: forget it
@@ -229,7 +229,7 @@ function renderDonor(){
   { const fd=/^Friedensdorf/i.test(c.org||""), who=deliveryOptions(c).length>1 ? L(`to ${organiserName(c)} or ${c.org}`,`an ${organiserName(c)} oder ${fd?"das ":""}${c.org}`) : ""; $("#railDl").textContent = (who?who+" ":"") + (c.deadline ? L("by ","bis ")+shortDate(c.deadline) : L("before the deadline","vor der Frist")); $("#railDl").textContent = $("#railDl").textContent.charAt(0).toUpperCase()+$("#railDl").textContent.slice(1); }
   const opts = deliveryOptions(c);
   const budget = esc(c.budget||"€20–30");
-  $("#step2").innerHTML = L(`<b>Buy &amp; wrap the gift.</b> Spend max. ${budget} on the gift, wrap it nicely and write the wish number clearly on the wrapping. If you like, add a few Christmas greetings for the child.`,`<b>Geschenk kaufen &amp; einpacken.</b> Besorge das Geschenk für max. ${budget}, packe es schön ein und schreibe die Wunschnummer gut sichtbar auf das Geschenkpapier. Wenn du magst, schreib dem Kind noch ein paar Weihnachtsgrüße dazu.`);
+  $("#step2").innerHTML = L(`<b>Buy &amp; wrap the gift.</b> Spend max. ${budget} on the gift, wrap it – ideally in a Christmas gift bag rather than paper – and write the wish number clearly on it. If you like, add a few Christmas greetings for the child.`,`<b>Geschenk kaufen &amp; einpacken.</b> Besorge das Geschenk für max. ${budget}, packe es ein – am besten in eine Geschenktüte statt Papier – und schreibe die Wunschnummer gut sichtbar darauf. Wenn du magst, schreib dem Kind noch ein paar Weihnachtsgrüße dazu.`);
   const dl = c.deadline ? Math.ceil((new Date(c.deadline+"T23:59:59")-new Date())/864e5) : null;
   const dlTxt = c.deadline ? L(`It needs to arrive by <b>${esc(shortDate(c.deadline))}</b>`,`Es muss bis <b>${esc(shortDate(c.deadline))}</b> ankommen`)+(dl>=0?` <span class="dl-inl">(${L(dl===1?"1 day left":dl+" days left",dl===1?"noch 1 Tag":"noch "+dl+" Tage")})</span>`:"")+"." : L("It just needs to arrive in time.","Hauptsache, es kommt rechtzeitig an.");
   $("#step3").innerHTML = L(`<b>Send or bring it.</b> Hand the wrapped gift over in person to ${esc(organiserName(c).split(" ")[0])} – or send it directly to ${esc(c.org&&/^Friedensdorf/i.test(c.org)?"Friedensdorf":c.org)}: put it in a shipping box and write “${esc(pkgName(c))}” on the parcel. `,`<b>Schicken oder bringen.</b> Gib das eingepackte Geschenk persönlich bei ${esc(organiserName(c).split(" ")[0])} ab – oder schick es direkt an ${esc(c.org&&/^Friedensdorf/i.test(c.org)?"das Friedensdorf":c.org)}: packe es in einen Versandkarton und schreibe „${esc(pkgName(c))}“ auf das Paket. `)+dlTxt+`
@@ -346,7 +346,7 @@ function renderFaq(c){
     ["Wer bekommt die Geschenke?", `Kinder, die von ${c.org} betreut werden. Die Organisation hat die Wünsche gesammelt und sorgt dafür, dass jedes Geschenk bei den Kindern ankommt. Die Geschenke werden zwischen dem 26. und 29. Dezember übergeben.`],
     ["Warum sehe ich keinen Namen?", "Zum Schutz der Kinder. Die Wunschnummer reicht völlig – die Organisation weiß, zu welchem Kind sie gehört."],
     ["Wie viel sollte ein Geschenk kosten?", `Maximal ${c.budget||"€20–30"}. Bitte nicht darüber, damit es zwischen den Kindern fair bleibt.`],
-    ["Wie verpacke und beschrifte ich das Geschenk?", `Schön einpacken und außen gut sichtbar die Wunschnummer und „${pkgName(c)}“ draufschreiben – zum Beispiel „Nr. 007 · ${pkgName(c)}“. Bitte nicht draufschreiben, was drin ist.`],
+    ["Wie verpacke und beschrifte ich das Geschenk?", `Einpacken ist nicht zwingend nötig – am besten nutzt du eine Weihnachtstüte, denn die Mitarbeitenden vom Friedensdorf müssen vor der Übergabe prüfen, ob das richtige Geschenk beim richtigen Kind ankommt. Wichtig ist nur: außen gut sichtbar die Wunschnummer und „${pkgName(c)}“ draufschreiben – zum Beispiel „Nr. 007 · ${pkgName(c)}“. Bitte nicht draufschreiben, was drin ist.`],
     ["Wann und wohin geht mein Geschenk?", `Beim Reservieren wählst du: ${opts}. Bitte schick die Geschenke bis ${due} los.`],
     ...(/Dinslaken/i.test(c.shipTo||"") ? [["Warum geht das Paket nach Dinslaken und nicht nach Oberhausen?", `In Dinslaken ist die Sammelstelle von Friedensdorf International. Dort kommen alle Pakete an und werden rechtzeitig ins Friedensdorf gebracht. Deshalb sind der Betreff „${pkgName(c)}“ und die Wunschnummer außen auf der Verpackung so wichtig – nur so landet jedes Geschenk beim richtigen Kind.`]] : []),
     ["Ich wohne nicht in der Nähe – kann ich trotzdem mitmachen?", c.shipTo ? `Ja! Wähle beim Reservieren „Direkt an ${c.org} schicken“ und schick dein Paket an: ${c.shipTo}. Bitte so losschicken, dass es bis ${due} ankommt.` : "Ja – melde dich einfach beim Orga-Team, dann klären wir den Versand."],
@@ -359,7 +359,7 @@ function renderFaq(c){
     ["Who receives the gifts?", `Children supported by ${c.org}. The organisation collected the wishes and makes sure every gift reaches the children. The gifts will be handed over between 26 and 29 December.`],
     ["Why can't I see a name?", "To protect the children. The wish number is all that's needed – the organisation knows which child it belongs to."],
     ["How much should a gift cost?", `Max. ${c.budget||"€20–30"}. Please don't go above it, so it stays fair between the children.`],
-    ["How do I wrap and label the gift?", `Wrap it nicely and write the wish number and "${pkgName(c)}" clearly on the outside – for example "No. 007 · ${pkgName(c)}". Please don't write what's inside.`],
+    ["How do I wrap and label the gift?", `You don't have to wrap it in paper – a Christmas gift bag works just as well, since Friedensdorf's staff need to check before handing it over that the right gift reaches the right child. What matters: write the wish number and "${pkgName(c)}" clearly on the outside – for example "No. 007 · ${pkgName(c)}". Please don't write what's inside.`],
     ["When and where does my gift go?", `When you reserve, you choose: ${opts}. Please send the gifts by ${due}.`],
     ...(/Dinslaken/i.test(c.shipTo||"") ? [["Why does the parcel go to Dinslaken and not to Oberhausen?", `Dinslaken is where Friedensdorf International collects all parcels. From there, every gift is brought to Friedensdorf in good time. That's why the reference "${pkgName(c)}" and the wish number on the outside of the package matter so much – it's how each gift reaches the right child.`]] : []),
     ["I'm not nearby – can I still take part?", c.shipTo ? `Yes! When reserving, choose "send it directly to ${c.org}" and post your package to: ${c.shipTo}. Please send it so it arrives by ${due}.` : "Yes – please get in touch with the organiser about posting your gift."],
@@ -384,8 +384,8 @@ function positions(n){
   if(!n) return {pts:[],s:100};
   const wide = innerWidth<600; // phone: bigger tags, spread out to the branch tips
   if(wide && n<=14){ // phone: fixed slots – outer tags hang right from the branch tips
-    const SLOTS=[[500,150],[420,298],[580,298],[500,462],[320,408],[680,408],[380,602],[620,602],[230,648],[770,648],[340,772],[660,772],[500,602],[500,772]];
-    return {pts:SLOTS.slice(0,n).map(([x,y])=>({x,y})), s:128};
+    const SLOTS=[[500,120],[340,300],[660,300],[500,420],[180,500],[820,500],[330,610],[670,610],[500,730],[130,720],[870,720],[300,850],[700,850],[500,960]];
+    return {pts:SLOTS.slice(0,n).map(([x,y])=>({x,y})), s:162};
   }
   if(!wide){ // laptop, few wishes: roomy rows without overlap (as long as tags stay large)
     for(let s=150;s>=104;s-=4){
@@ -496,7 +496,7 @@ function renderList(ws, c){
 
 /* ---------- modal ---------- */
 function privacyHTML(){
-  const c=curCampaign()||{}; const org=c.org||"Friedensdorf Oberhausen";
+  const c=curCampaign()||{}; const org=c.org||"Friedensdorf International";
   return `<div class="privtxt">${L(`
 <h3>Privacy – in short</h3>
 <h4>Who is responsible</h4><p>Anika Lerch, private individual, Amsterdam. Contact: <a href="mailto:anikalerch@greenfriend.org">anikalerch@greenfriend.org</a>. This is a private, non-commercial initiative.</p>
@@ -600,14 +600,14 @@ function openWish(id){
   const readOnly = false;
   openModal(`<div class="bigtag">
     <div class="no">${L("WISH NO.","WUNSCH NR.")} ${esc(w.code)}</div>
-    <div class="w">${esc(giftOf(w))}</div>
+    ${giftTitle(w)}
     ${meta}
     <p class="privnote">${L("To protect the children: no names, just a number.","Zum Schutz der Kinder ohne Namen – nur mit Nummer.")}</p>
     ${readOnly ? `<p class="note">${L(`You can view this tree but not reserve wishes. Ask the person who shared it to give you "Contributor" access.`,`Du kannst den Baum ansehen, aber keine Wünsche reservieren. Bitte die Person, die ihn geteilt hat, dir Zugriff als „Mitwirkende:r“ zu geben.`)}</p>` : `
     <div class="formbox">
     ${contactFieldsHTML(true)}
     ${deliveryPickerHTML(c, deliveryOptions(c).length<2 ? deliveryOptions(c)[0].id : null)}
-    <p class="note mailnote">${L(`After reserving you'll see all the details right away. About a week before the deadline, ${esc(organiserName(c).split(" ")[0])} will send you a short reminder by email.`,`Nach dem Reservieren siehst du sofort alle Details. Etwa eine Woche vor der Frist schickt dir ${esc(organiserName(c).split(" ")[0])} eine kurze Erinnerung per E-Mail.`)}</p>
+    <p class="note mailnote">${L(`After reserving you'll see all the details right away and can download them as a PDF – if you send it by post, including the parcel label.`,`Nach dem Reservieren siehst du sofort alle Details und kannst sie als PDF herunterladen – beim Versand per Post inklusive Paketaufkleber.`)}</p>
     </div>
     <button class="btn red full" id="resBtn">🎁 ${L("Grant this wish","Diesen Wunsch erfüllen")}</button>
     <p class="note">${L(`By reserving you commit to getting the gift there by ${esc(fmtDate(c.deadline))}. You can release your reservation until ${esc(fmtDate(relUntil(c)))}.`,`Mit dem Reservieren sagst du zu, dass das Geschenk bis ${esc(fmtDate(c.deadline))} ankommt. Bis zum ${esc(fmtDate(relUntil(c)))} kannst du die Reservierung wieder aufheben.`)}</p>
@@ -640,7 +640,7 @@ function loadJsPDF(){ return import("jspdf"); }
 async function makeLabelPdf(w,c,d){
   const {jsPDF}=await loadJsPDF();
   const doc=new jsPDF({unit:"mm",format:"a4"});
-  const clean=t=>String(t||"").replace(/[^\x20-\x7E -ÿ–—€\n]/g,"");
+  const clean=t=>String(t||"").replace(/[^\x20-\x7E -ÿ–—€„“”‚‘’\n]/g,"");
   const label=(y)=>{
     doc.setLineDashPattern([2,2],0); doc.setDrawColor(198,61,58); doc.setLineWidth(0.6); doc.roundedRect(20,y,170,92,4,4);
     doc.setLineDashPattern([],0);
@@ -656,14 +656,40 @@ async function makeLabelPdf(w,c,d){
     doc.setTextColor(29,26,22); doc.setFont("helvetica","bold"); doc.setFontSize(18);
     doc.text(doc.splitTextToSize(clean(c.shipTo||d.where),90), 92, y+56);
   };
-  doc.setFont("helvetica","bold"); doc.setFontSize(18); doc.setTextColor(29,26,22);
-  doc.text(L("Your Wishing Tree package label","Dein Wunschbaum-Paketaufkleber"), 20, 20);
+  const r=S.reservations[w.id]||{}; const who=clean((S.myContact&&S.myContact.name)||r.name||"");
+  const kid=[genderWord(w)?genderWord(w).charAt(0).toUpperCase()+genderWord(w).slice(1):"", w.age?`${w.age} ${L("years","Jahre")}`:""].filter(Boolean).join(", ");
+  let y=20;
+  doc.setFont("helvetica","bold"); doc.setFontSize(10); doc.setTextColor(198,61,58);
+  doc.text(L("YOUR RESERVATION","DEINE RESERVIERUNG"), 20, y);
+  doc.setFontSize(24); doc.text(L("Wish No. ","Wunsch Nr. ")+clean(w.code), 20, y+11);
+  doc.setTextColor(29,26,22); doc.setFontSize(16); doc.text(doc.splitTextToSize(clean(giftOf(w)),170), 20, y+20);
   doc.setFont("helvetica","normal"); doc.setFontSize(11); doc.setTextColor(90,84,72);
-  doc.text(doc.splitTextToSize(L("Cut out the label and tape it on the outside of the wrapped gift. That's how your gift reaches the right child.","Schneide das Etikett aus und kleb es außen auf das eingepackte Geschenk. So kommt dein Geschenk beim richtigen Kind an."),170), 20, 28);
-  label(40);
+  doc.text(clean([kid, L("Budget ","Budget ")+(c.budget||"€20–30"), who?L("Reserved by ","Reserviert von ")+who:""].filter(Boolean).join("  ·  ")), 20, y+28);
+  doc.setDrawColor(220,212,198); doc.setLineWidth(0.3); doc.line(20, y+33, 190, y+33);
+  const row=(lab,val,yy)=>{ doc.setFont("helvetica","bold"); doc.setFontSize(10); doc.setTextColor(140,130,115); doc.text(clean(lab),20,yy);
+    doc.setFont("helvetica","normal"); doc.setFontSize(11); doc.setTextColor(29,26,22); const t=doc.splitTextToSize(clean(val),125); doc.text(t,62,yy); return yy+Math.max(7,t.length*5+2); };
+  let yy=y+41;
+  const how = d.id==="direct" ? L(`Send it by post directly to Friedensdorf (collection point):\n`,`Per Post direkt an das Friedensdorf (Sammelstelle):\n`)+(c.shipTo||d.where)
+                              : L(`Hand it over in person to ${organiserName(c)}:\n`,`Persönlich bei ${organiserName(c)} abgeben:\n`)+(c.dropoff||d.where);
+  yy=row(L("Delivery","Abgabe"), how, yy);
+  yy=row(L("Deadline","Frist"), L(`Arrive by ${fmtDate(c.deadline)}`,`Bis ${fmtDate(c.deadline)}`), yy);
+  yy=row(L("Change of plans?","Doch keine Zeit?"), L(`Release your reservation on the website until ${fmtDate(relUntil(c))} – or write to anikalerch@greenfriend.org.`,`Reservierung auf der Website bis ${fmtDate(relUntil(c))} aufheben – oder an anikalerch@greenfriend.org schreiben.`), yy);
+  const ship = d.id==="direct";
+  yy=row(L("Wrap & label","Einpacken"), ship ? L(`Wrap the gift and tape the label below on the outside – please don't write what's inside.`,`Geschenk einpacken und den Aufkleber unten außen aufkleben – bitte nicht draufschreiben, was drin ist.`)
+                                             : L(`Wrap the gift and write "No. ${w.code} · ${pkgName(c)}" clearly on the wrapping – please don't write what's inside.`,`Geschenk einpacken und „Nr. ${w.code} · ${pkgName(c)}“ gut sichtbar auf das Geschenkpapier schreiben – bitte nicht draufschreiben, was drin ist.`), yy);
+  if(ship){
+  const ly=Math.max(yy+10,140);
+  doc.setFont("helvetica","normal"); doc.setFontSize(9); doc.setTextColor(140,130,115);
+  doc.text(L("✂ Cut out the label and tape it on the outside of the wrapped gift","Aufkleber ausschneiden und außen auf das eingepackte Geschenk kleben").replace("✂ ",""), 20, ly-3);
+  label(ly);
+  }
   doc.setFontSize(9); doc.setTextColor(140,130,115);
   doc.text(clean(L(`Organised by ${organiserName(c)} for ${c.org}`,`Organisiert von ${organiserName(c)} für ${c.org}`)), 20, 285);
   return doc.output("arraybuffer");
+}
+function giftTitle(w){
+  if(!w.link) return `<div class="w">${esc(giftOf(w))}</div>`;
+  return `<a class="w wlink" href="${esc(w.link)}" target="_blank" rel="noopener noreferrer" title="${L("Gift idea – opens in a new tab","Geschenkidee – öffnet in neuem Tab")}">${esc(giftOf(w))}<span class="ext">↗</span></a>`;
 }
 function metaHTML(w,c){ return `<div class="meta">${(w.age||w.gender)?`<span>${genderIcon(w)} ${genderWord(w)?genderWord(w).charAt(0).toUpperCase()+genderWord(w).slice(1):L("Child","Kind")}${w.age?`, ${esc(w.age)} ${L("years","Jahre")}`:""}</span>`:""}<span>💶 ${esc(c.budget||"€20–30")}</span></div>`; }
 function ownCanRelease(w,c){ const t=S.tokens[w.code]; return canRelease(c) && (!t || t.canRelease!==false); }
@@ -678,21 +704,22 @@ function successHTML(w,c,again,deliv){
   const done = !!r.sent;
   return `<div class="bigtag success">
     <div class="no">${L("WISH NO.","WUNSCH NR.")} ${esc(w.code)}</div>
-    <div class="w">${esc(giftOf(w))}</div>
+    ${giftTitle(w)}
     ${metaHTML(w,c)}
     <p class="thx">${again?L("✓ You're granting this wish","✓ Du erfüllst diesen Wunsch"):L("🎉 Reserved – thank you, you're putting a smile on a child's face!","🎉 Reserviert – danke, du zauberst einem Kind ein Lächeln ins Gesicht!")}</p>
+    <p class="dlhint">${L("Important: download your reservation so you have all the details ready for the next steps.","Wichtig: Lade deine Reservierung herunter, damit du alle Details für die nächsten Schritte zur Hand hast.")}</p>
+    <button class="btn red full" id="pdfBtn" style="margin:4px 0 14px">📄 ${d.id==="direct"?L("Download confirmation &amp; label","Bestätigung &amp; Aufkleber herunterladen"):L("Download confirmation","Bestätigung herunterladen")}</button>
     <ol class="flow onebox">
       <li><i>1</i><div><b>${L("Buy the gift","Geschenk kaufen")}</b><p>${L(`For max. ${esc(c.budget||"€20–30")}`,`Für max. ${esc(c.budget||"€20–30")}`)}.</p></div></li>
       <li><i>2</i><div><b>${L("Gift-wrap it &amp; label it with:","Als Geschenk einpacken &amp; beschriften mit:")}</b>
         <div class="labelbox"><div class="lb-main">${L("No.","Nr.")} ${esc(w.code)}</div><div class="lb-sub">${esc(pkgName(c))}</div></div>
-        <button class="xbtn" id="pdfBtn" ${S.dl?"":"hidden"}>🖨️ ${L("Print label instead","Oder Aufkleber drucken")}</button></div></li>
+</div></li>
       <li><i>3</i><div><b>${d.id==="direct"?L("Send it","Verschicken"):L("Bring it","Vorbeibringen")}</b><p>${toWhom}</p><div class="addr">${esc(d.where)}</div>
         ${others.length?`<p class="small">${others.map(o=>`${L("Would you rather","Doch lieber")} <a href="#" class="dlink" data-setdeliv="${o.id}">${esc(L(o.title.charAt(0).toLowerCase()+o.title.slice(1),o.title.charAt(0).toLowerCase()+o.title.slice(1)))}</a>?`).join(" · ")}</p>`:""}</div></li>
     </ol>
-    <p class="note mailnote">${L(`You will receive an email with your details. You can also open them any time by tapping your yellow tag <b>No. ${esc(w.code)}</b> on the tree.`,`Du bekommst eine E-Mail mit allen Details. Du kannst sie auch jederzeit wieder öffnen, indem du am Baum auf deinen gelben Anhänger <b>Nr. ${esc(w.code)}</b> tippst.`)}</p>
+    ${d.id==="direct"?`<p class="note mailnote">${L(`Download your confirmation incl. label. You can reopen the details any time by tapping your yellow tag <b>No. ${esc(w.code)}</b> – on the same device you used to reserve.`,`Lade deine Bestätigung inkl. Aufkleber herunter. Die Details öffnest du jederzeit wieder über deinen gelben Anhänger <b>Nr. ${esc(w.code)}</b> – auf demselben Gerät wie beim Reservieren.`)}</p>`:""}
     <button class="btn dark full" id="okBtn">${L("Back to the tree","Zurück zum Baum")}</button>
     ${ownCanRelease(w,c)?`<button class="btn ghost full" id="relBtn2" style="color:#6c6457">${L("Release reservation","Reservierung aufheben")}</button>`:""}
-    ${ownCanRelease(w,c)?`<p class="relrow relbelow">${L(`Can't make it after all? You can release your reservation until ${esc(fmtDate(relUntil(c)))}.`,`Doch keine Zeit? Du kannst die Reservierung bis zum ${esc(fmtDate(relUntil(c)))} aufheben.`)}</p>`:""}
 
   </div>`;
 }
@@ -706,9 +733,9 @@ function bindSuccess(w,c){
       const d=deliveryOf(c,(S.tokens[w.code]||{}).delivery);
       const buf=await makeLabelPdf(w,c,d);
       const url=URL.createObjectURL(new Blob([buf],{type:"application/pdf"}));
-      const a=document.createElement("a"); a.href=url; a.download=`wishing-tree-label-${w.code}.pdf`; document.body.appendChild(a); a.click(); a.remove();
+      const a=document.createElement("a"); a.href=url; a.download=`wunschbaum-nr-${w.code}.pdf`; document.body.appendChild(a); a.click(); a.remove();
       setTimeout(()=>URL.revokeObjectURL(url), 4000);
-    }catch(e){ toast(L("The label couldn't be created here.","Der Aufkleber konnte hier nicht erstellt werden.")); }
+    }catch(e){ toast(L("The confirmation couldn't be created here.","Die Bestätigung konnte hier nicht erstellt werden.")); }
     pb.disabled=false; pb.textContent=old;
   };
   const tok=()=> (S.tokens[w.code]||{}).token;

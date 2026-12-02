@@ -1,7 +1,7 @@
 # Wunschbaum (Wishing Tree) — Tool A
 
 ## Identity
-Public, bilingual (DE/EN) Christmas wish-tree page for Anika Lerch's private campaign for Friedensdorf Oberhausen: visitors pick a child's wish from a tree, reserve it with name and email, get three steps and a personal link; others report a money donation. No login.
+Public, bilingual (DE/EN) Christmas wish-tree page for Anika Lerch's private campaign for Friedensdorf International: visitors pick a child's wish from a tree, reserve it with name and email, get three steps and a personal link; others report a money donation. No login.
 Tier: 2 — public page, no login, data persists to Supabase, all access through server functions (D3+A1)
 Spec version governed: v1.2 — the version of docs/product-spec.md these rules were derived from.
 Position: Tool 1 of 2 in the anika-wunschbaum stack — creates the schema and holds the canonical docs/access-matrix.md, docs/user-stories.md and docs/supabase-setup.md (Tool B, the organiser's management tool, comes later).

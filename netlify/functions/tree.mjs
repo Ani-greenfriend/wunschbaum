@@ -1,5 +1,5 @@
 // tree — read-only public projection (access-matrix §6 #2).
-// Returns campaign public fields, each wish's code/gift/gift_en/gender/age + computed `taken`,
+// Returns campaign public fields, each wish's code/gift/gift_en/gender/age/link + computed `taken`,
 // and the counts. Never donor fields, token hashes or `hint`.
 import { db, json } from '../lib/common.mjs';
 
@@ -16,7 +16,7 @@ export default async (req) => {
     const s = db();
     const [c, w, r, p] = await Promise.all([
       s.from('campaign').select(CAMPAIGN_FIELDS).limit(1).maybeSingle(),
-      s.from('wishes').select('id,code,gift,gift_en,gender,age').order('code'),
+      s.from('wishes').select('id,code,gift,gift_en,gender,age,link').order('code'),
       s.from('reservations').select('wish_id').in('status', ['reserved', 'received']),
       s.from('pledges').select('id', { count: 'exact', head: true }),
     ]);
@@ -29,6 +29,7 @@ export default async (req) => {
       gift_en: x.gift_en,
       gender: x.gender,
       age: x.age,
+      link: x.link || null,
       taken: takenIds.has(x.id),
     }));
     return json(200, {

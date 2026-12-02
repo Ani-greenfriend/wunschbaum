@@ -4,7 +4,7 @@ Exact texts as on the live prototype on 1 December 2026. Claude Code seeds the `
 
 | Field | Value |
 |---|---|
-| org_name | Friedensdorf Oberhausen |
+| org_name | Friedensdorf International |
 | org_url | https://friedensdorf.de |
 | organiser_name | Anika Lerch |
 | organiser_email | anikalerch@greenfriend.org |
@@ -32,7 +32,7 @@ My family has supported Friedensdorf for as long as I can remember. I still reme
 
 Below the text: „Danke für Eure Teilnahme, Anika“ / “Thank you for taking part, Anika”
 
-## for_whom_de (heading „Friedensdorf Oberhausen“)
+## for_whom_de (heading „Friedensdorf International“)
 
 ```
 Seit 1967 hilft das Friedensdorf verletzten und kranken Kindern aus Kriegs- und Krisengebieten durch medizinische Behandlungen hier in Europa, weil die Strukturen vor Ort fehlen oder die Leistungen für die Familien unbezahlbar sind.
@@ -44,7 +44,7 @@ Auch in dieser Weihnachtszeit sind rund 170 Kinder fern von ihren Familien und i
 Wenn du noch mehr geben möchtest, hilft jede Spende an das Friedensdorf weiter: für Lebensmittelpakete, Medikamente, Verbandsmaterial und Hilfsgüter, die direkt in den Heimatländern der Kinder gebraucht werden.
 ```
 
-## for_whom_en (heading “Friedensdorf Oberhausen”)
+## for_whom_en (heading “Friedensdorf International”)
 
 ```
 Since 1967, Friedensdorf has been helping injured and sick children from war and crisis zones with medical treatment here in Europe, because the structures are missing at home or the treatment is unaffordable for their families.
@@ -60,8 +60,8 @@ Below the text: „Wenn du mehr wissen möchtest: friedensdorf.de“ / “Want t
 
 ## Disclaimer (bottom of the donation panel)
 
-DE: * Eine private Initiative von Anika Lerch gemeinsam mit dem Friedensdorf Oberhausen. Alle Spenden gehen direkt an das Friedensdorf Oberhausen.
-EN: * A private initiative of Anika Lerch together with Friedensdorf Oberhausen. All donations go directly to Friedensdorf Oberhausen.
+DE: * Eine private Initiative von Anika Lerch gemeinsam mit dem Friedensdorf International. Alle Spenden gehen direkt an das Friedensdorf International.
+EN: * A private initiative of Anika Lerch together with Friedensdorf International. All donations go directly to Friedensdorf International.
 
 ## Contact box
 

@@ -33,8 +33,8 @@ export function confirmationEmail({ lang, name, wish, delivery, campaign, link }
   const step3 =
     delivery === 'direct'
       ? de
-        ? `Leg das eingepackte Geschenk in einen Versandkarton und schreib ${no} auch auf den Karton. Schick ihn so an Friedensdorf Oberhausen, dass er bis ${deadline} ankommt:`
-        : `Put the wrapped gift in a shipping box and write ${no} on the box as well. Post it to Friedensdorf Oberhausen so it arrives by ${deadline}:`
+        ? `Leg das eingepackte Geschenk in einen Versandkarton und schreib ${no} auch auf den Karton. Schick ihn so an Friedensdorf International, dass er bis ${deadline} ankommt:`
+        : `Put the wrapped gift in a shipping box and write ${no} on the box as well. Post it to Friedensdorf International so it arrives by ${deadline}:`
       : de
         ? `Bring das eingepackte Geschenk bis ${deadline} zu ${campaign.organiser_name}:`
         : `Bring the wrapped gift to ${campaign.organiser_name} by ${deadline}:`;
