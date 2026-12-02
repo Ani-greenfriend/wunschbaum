@@ -167,7 +167,7 @@ Drei Schritte zu einem Lächeln
 Wunsch aussuchen & reservieren. Suche dir einen Wunsch aus, den du gern erfüllen möchtest, und reserviere ihn, damit ihn niemand anderes nimmt. Ein Tipp auf den Wunsch zeigt eine Geschenkidee – die Links sind nur Inspiration.
 🎄 Zum Baum ↑
 No. 7
-Geschenk kaufen & einpacken. Besorge das Geschenk für max. €20–30, packe es ein – am besten in eine Geschenktüte statt Papier – und schreibe die Wunschnummer gut sichtbar darauf. Wenn du magst, schreib dem Kind noch ein paar Weihnachtsgrüße dazu.
+Geschenk kaufen & einpacken. Besorge das Geschenk für max. €20–30, packe es in eine Geschenktüte und schreibe die Wunschnummer gut sichtbar darauf. Wenn du magst, schreib dem Kind noch ein paar Weihnachtsgrüße dazu.
 No. 7
 Schicken oder bringen. Gib das eingepackte Geschenk persönlich bei Anika ab – oder schick es direkt an das Friedensdorf: packe es in einen Versandkarton und schreibe „Wishing Tree 2026“ auf das Paket. Es muss bis 22. Dezember ankommen (noch 22 Tage).
 Zwei Wege zum Ziel
@@ -661,7 +661,7 @@ Three steps to a smile
 Pick & reserve a wish. Pick a wish you would like to buy and reserve it, so nobody else can take it. Tap the wish for a gift idea – the links are just inspiration.
 🎄 To the tree ↑
 No. 7
-Buy & wrap the gift. Spend max. €20–30 on the gift, wrap it – ideally in a Christmas gift bag rather than paper – and write the wish number clearly on it. If you like, add a few Christmas greetings for the child.
+Buy & wrap the gift. Spend max. €20–30 on the gift, put it in a gift bag and write the wish number clearly on it. If you like, add a few Christmas greetings for the child.
 No. 7
 Send or bring it. Hand the wrapped gift over in person to Anika – or send it directly to Friedensdorf: put it in a shipping box and write “Wishing Tree 2026” on the parcel. It needs to arrive by 22 December (22 days left).
 Two ways to get it there
