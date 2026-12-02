@@ -15,11 +15,11 @@ Wunschbaum
 für das Friedensdorf International
 EN
 DE
-23
+22
 TAGE
-01
+09
 STD.
-28
+30
 MIN.
 bis
 Weihnachten
@@ -164,12 +164,12 @@ Bastelset Freundschaftsbänder
 Mädchen · 10 Jahre
 SO FUNKTIONIERT'S
 Drei Schritte zu einem Lächeln
-Wunsch aussuchen & reservieren. Suche dir einen Wunsch aus, den du gern erfüllen möchtest, und reserviere ihn, damit ihn niemand anderes nimmt. Ein Tipp auf den Wunsch zeigt eine Geschenkidee – die Links sind nur Inspiration.
+Wunsch aussuchen & reservieren. Suche dir einen Wunsch aus, den du gern erfüllen möchtest, und reserviere ihn, damit ihn niemand anderes nimmt. Ein Klick auf den Wunsch zeigt eine Geschenkidee.
 🎄 Zum Baum ↑
 No. 7
-Geschenk kaufen & einpacken. Besorge das Geschenk für max. €20–30, packe es in eine Geschenktüte und schreibe die Wunschnummer gut sichtbar darauf. Wenn du magst, schreib dem Kind noch ein paar Weihnachtsgrüße dazu.
+Geschenk kaufen & in eine Geschenktüte einpacken. Max. €20–30, lose in eine Geschenktüte gepackt (das Friedensdorf prüft jedes Geschenk), Wunschnummer gut sichtbar darauf. Ein Weihnachtsgruß für das Kind ist herzlich willkommen.
 No. 7
-Schicken oder bringen. Gib das eingepackte Geschenk persönlich bei Anika ab – oder schick es direkt an das Friedensdorf: packe es in einen Versandkarton und schreibe „Wishing Tree 2026“ auf das Paket. Es muss bis 22. Dezember ankommen (noch 22 Tage).
+Schicken oder bringen. Gib die Geschenktüte persönlich bei Anika ab – oder schick es direkt an das Friedensdorf: packe es in einen Versandkarton und schreibe „Wishing Tree 2026“ auf das Paket. Es muss bis 22. Dezember ankommen (noch 21 Tage).
 Zwei Wege zum Ziel
 Option A – Zu Anika Lerch bringen
 Übergib es persönlich an Anika Lerch – alle Geschenke werden dann gesammelt zu Friedensdorf International gebracht.
@@ -179,12 +179,13 @@ Schick es direkt an ihre Adresse – ideal, wenn du nicht in der Nähe wohnst.
 Friedensdorf International
 Lanterstraße 21
 46539 Dinslaken
+Deutschland
 HINTERGRUND
 Warum – und für wen
 FÜR WEN WIR SAMMELN
 Friedensdorf International
 
-Seit 1967 hilft das Friedensdorf verletzten und kranken Kindern aus Kriegs- und Krisengebieten durch medizinische Behandlungen hier in Europa, weil die Strukturen vor Ort fehlen oder die Leistungen für die Familien unbezahlbar sind.
+Seit 1967 hilft Friedensdorf International verletzten und kranken Kindern aus Kriegs- und Krisengebieten durch medizinische Behandlungen hier in Europa, weil die Strukturen vor Ort fehlen oder die Leistungen für die Familien unbezahlbar sind.
 
 WEIHNACHTEN IM FRIEDENSDORF
 
@@ -199,7 +200,7 @@ Wenn du mehr wissen möchtest: friedensdorf.de
 PERSÖNLICH
 Warum ich das mache
 
-Meine Familie unterstützt das Friedensdorf, solange ich denken kann. Ich erinnere mich noch gut daran, wie wir in der Adventszeit gemeinsam Lebensmittelpakete gepackt haben. Später habe ich bei meinen Arbeitgebern Wunschbaumaktionen organisiert. Dieses Jahr stelle ich die Aktion zum ersten Mal allein auf die Beine, um Kindern, die es nicht so gut haben wie wir, etwas zurückzugeben – und freue mich sehr, wenn du dabei bist.
+Meine Familie unterstützt das Friedensdorf, solange ich denken kann. Ich erinnere mich noch gut daran, wie wir in der Adventszeit gemeinsam Lebensmittelpakete gepackt haben. Später habe ich bei meinen Arbeitgebern Wunschbaumaktionen organisiert. Dieses Jahr stelle ich die Aktion zum ersten Mal allein auf die Beine, um Kindern in einer schweren Zeit etwas zurückzugeben – und freue mich sehr, wenn du dabei bist.
 
 Danke für Eure Teilnahme, Anika
 
@@ -221,22 +222,22 @@ Kopieren
 
 * Eine private Initiative von Anika Lerch gemeinsam mit dem Friedensdorf International. Alle Spenden gehen direkt an das Friedensdorf International.
 
-TIPPS ZUM EINPACKEN
-Mit Liebe verpackt – für das Kind und den Planeten
-🧣
-Nimm, was da ist
+TIPPS ZUR GESCHENKTÜTE
+Mit Liebe verschenkt – für das Kind und den Planeten
+🛍️
+Geschenktüte statt Papier
 
-Ein Schal, ein Geschirrtuch, Stoffreste (Furoshiki-Stil) oder Seiten aus einem schönen Magazin sind tolles Geschenkpapier – und geben alten Dingen ein zweites Leben.
+Friedensdorf International prüft jedes Geschenk vor der Übergabe. Pack es deshalb bitte nicht in Papier, sondern in eine schöne Geschenktüte ein.
 
-📜
-Papier statt Plastik
+♻️
+Tüte wiederverwenden
 
-Nimm Recycling-Packpapier oder alte Landkarten und verzichte auf Glitzer und Folie – die lassen sich nicht recyceln. Mit Schnur binden oder Papierklebeband nutzen.
+Eine Stofftasche, ein Jutebeutel oder eine Geschenktüte, die du schon hast, ist ideal. Lose mit Schnur oder Schleife zubinden – nicht zukleben.
 
 🏷️
 Gut beschriften
 
-Wunschnummer und „Wishing Tree 2026“ gut sichtbar außen auf das eingepackte Geschenk – aber nicht verraten, was drin ist. So findet jedes Geschenk das richtige Kind.
+Wunschnummer und „Wishing Tree 2026“ gut sichtbar auf die Geschenktüte schreiben (oder einen Anhänger daran binden). So findet jedes Geschenk das richtige Kind.
 
 🧸
 Sicher für die Kleinen
@@ -267,21 +268,21 @@ Wie viel sollte ein Geschenk kosten?
 
 Maximal €20–30. Bitte nicht darüber, damit es zwischen den Kindern fair bleibt.
 
-Wie verpacke und beschrifte ich das Geschenk?
+Wie packe und beschrifte ich das Geschenk?
 
-Einpacken ist nicht zwingend nötig – am besten nutzt du eine Weihnachtstüte, denn die Mitarbeitenden vom Friedensdorf müssen vor der Übergabe prüfen, ob das richtige Geschenk beim richtigen Kind ankommt. Wichtig ist nur: außen gut sichtbar die Wunschnummer und „Wishing Tree 2026“ draufschreiben – zum Beispiel „Nr. 007 · Wishing Tree 2026“. Bitte nicht draufschreiben, was drin ist.
+Du musst dein Geschenk NICHT zwingend einpacken, im Idealfall nutzt du eine Weihnachtstüte. Die Mitarbeitenden vom Friedensdorf müssen vor der Vergabe nämlich prüfen, ob das richtige Geschenk auch das richtige Kind erreicht. Wichtig ist, außen gut sichtbar die Wunschnummer und „Wishing Tree 2026“ draufzuschreiben – zum Beispiel „Nr. 007 · Wishing Tree 2026“. Bitte nicht draufschreiben, was drin ist.
 
 Wann und wohin geht mein Geschenk?
 
-Beim Reservieren wählst du: zu Anika Lerch bringen (Bert Haanstrakade 132, 1087DN Amsterdam), oder direkt an Friedensdorf International schicken (Friedensdorf International Lanterstraße 21 46539 Dinslaken). Bitte schick die Geschenke bis 22. Dezember 2026 los.
+Beim Reservieren wählst du: zu Anika Lerch bringen (Bert Haanstrakade 132, 1087DN Amsterdam), oder direkt an Friedensdorf International schicken (Friedensdorf International Lanterstraße 21 46539 Dinslaken Deutschland). Bitte schick die Geschenke bis 22. Dezember 2026 los.
 
 Warum geht das Paket nach Dinslaken und nicht nach Oberhausen?
 
-In Dinslaken ist die Sammelstelle von Friedensdorf International. Dort kommen alle Pakete an und werden rechtzeitig ins Friedensdorf gebracht. Deshalb sind der Betreff „Wishing Tree 2026“ und die Wunschnummer außen auf der Verpackung so wichtig – nur so landet jedes Geschenk beim richtigen Kind.
+In Dinslaken ist die Zentrale von Friedensdorf International. Dort kommen alle Pakete an und werden rechtzeitig in den nahegelegenen Heimbereich nach Oberhausen gebracht. Deshalb sind der Betreff „Wishing Tree 2026“ und die Wunschnummer außen auf der Verpackung so wichtig – nur so landet jedes Geschenk beim richtigen Kind.
 
 Ich wohne nicht in der Nähe – kann ich trotzdem mitmachen?
 
-Ja! Wähle beim Reservieren „Direkt an Friedensdorf International schicken“ und schick dein Paket an: Friedensdorf International Lanterstraße 21 46539 Dinslaken. Bitte so losschicken, dass es bis 22. Dezember 2026 ankommt.
+Ja! Wähle beim Reservieren „Direkt an Friedensdorf International schicken“ und schick dein Paket an: Friedensdorf International Lanterstraße 21 46539 Dinslaken Deutschland. Bitte so losschicken, dass es bis 22. Dezember 2026 ankommt.
 
 Kann ich stattdessen Geld spenden?
 
@@ -291,9 +292,13 @@ Kann ich mehrere Wünsche erfüllen?
 
 Sehr gern! Reserviere einfach weitere Anhänger – am besten, nachdem alle die Chance hatten, einen auszuwählen.
 
+Wie komme ich wieder an meine Reservierung?
+
+Tippe am Baum auf deinen gelben Anhänger. Auf dem Gerät, mit dem du reserviert hast, siehst du sofort alle Details. Auf einem anderen Gerät gibst du im Kasten „Ist das dein Wunsch?“ die E-Mail-Adresse ein, mit der du reserviert hast – passen Wunsch und E-Mail zusammen, siehst du deine Details und kannst die Bestätigung erneut herunterladen. Andere sehen nur, dass der Wunsch vergeben ist.
+
 Ich kann meinen Wunsch doch nicht erfüllen – was nun?
 
-Kein Problem: Tippe bis zum 20. Dezember 2026 auf deinen Anhänger und wähle „Reservierung aufheben“. Dann hängt der Wunsch wieder am Baum und jemand anderes kann ihn übernehmen. Du kannst dich auch direkt bei mir melden unter anikalerch@greenfriend.org – ich sorge dafür, dass die Lücke bis Weihnachten gefüllt wird.
+Kein Problem: Öffne deine Reservierung wie oben beschrieben und tippe bis zum 20. Dezember 2026 auf „Reservierung aufheben“. Dann hängt der Wunsch wieder am Baum und jemand anderes kann ihn übernehmen. Du kannst dich auch direkt bei mir melden unter anikalerch@greenfriend.org – ich sorge dafür, dass die Lücke bis Weihnachten gefüllt wird.
 
 Was passiert mit meinen Daten?
 
@@ -326,8 +331,9 @@ Direkt an Friedensdorf International schicken
 Friedensdorf International
 Lanterstraße 21
 46539 Dinslaken
+Deutschland
 
-Nach dem Reservieren siehst du sofort alle Details und kannst sie als PDF herunterladen – beim Versand per Post inklusive Paketaufkleber.
+Nach dem Reservieren siehst du sofort alle Details und kannst sie als PDF herunterladen – inklusive Aufkleber (für die Geschenktüte bzw. beim Versand per Post für das Paket).
 
 🎁 Diesen Wunsch erfüllen
 
@@ -347,20 +353,20 @@ Simon Jump Spielmatte↗
 
 Wichtig: Lade deine Reservierung herunter, damit du alle Details für die nächsten Schritte zur Hand hast.
 
-📄 Bestätigung herunterladen
+📄 Bestätigung & Aufkleber herunterladen
 1
 Geschenk kaufen
 
 Für max. €20–30.
 
 2
-Als Geschenk einpacken & beschriften mit:
+In eine Geschenktüte einpacken & beschriften mit:
 Nr. 001
 Wishing Tree 2026
 3
 Vorbeibringen
 
-Bring das eingepackte Geschenk bis 22. Dezember 2026 zu Anika Lerch:
+Bring die Geschenktüte bis 22. Dezember 2026 zu Anika Lerch:
 
 Bert Haanstrakade 132, 1087DN Amsterdam
 
@@ -389,17 +395,18 @@ Geschenk kaufen
 Für max. €20–30.
 
 2
-Als Geschenk einpacken & beschriften mit:
+In eine Geschenktüte einpacken & beschriften mit:
 Nr. 001
 Wishing Tree 2026
 3
 Verschicken
 
-Leg das eingepackte Geschenk in einen Versandkarton und schreib Nr. 001 auch auf den Karton. Schick ihn so an Friedensdorf International, dass er bis 22. Dezember 2026 ankommt:
+Leg die Geschenktüte in einen Versandkarton und schreib Nr. 001 auch auf den Karton. Schick ihn so an Friedensdorf International, dass er bis 22. Dezember 2026 ankommt:
 
 Friedensdorf International
 Lanterstraße 21
 46539 Dinslaken
+Deutschland
 
 Doch lieber zu Anika Lerch bringen?
 
@@ -428,6 +435,12 @@ Bop it - Spiel
 💶 €20–30
 
 ✨ wird schon erfüllt – jemand anderes hat ihn reserviert. Am Baum warten noch mehr Wünsche auf dich.
+
+Ist das dein Wunsch?
+
+Gib die E-Mail-Adresse ein, mit der du reserviert hast – dann siehst du deine Details oder kannst die Reservierung aufheben.
+
+Öffnen
 
 Anderen Wunsch aussuchen
 ```
@@ -492,7 +505,7 @@ Du kannst jederzeit fragen, was über dich gespeichert ist, es berichtigen oder 
 Alle Wünsche sind erfüllt. Danke!
 🎉 Alle Wünsche wurden erfüllt!
 
-Ganz herzlichen Dank an alle, die mitgemacht haben. Du kannst das Friedensdorf International trotzdem mit einer Spende unterstützen.
+Ganz herzlichen Dank an alle, die mitgemacht haben. Du kannst das Friedensdorf trotzdem mit einer Spende unterstützen.
 
 ♥ An das Friedensdorf International spenden
 ```
@@ -509,11 +522,11 @@ Wishing Tree
 for Friedensdorf International
 EN
 DE
-23
+22
 DAYS
-01
+09
 HRS
-27
+29
 MIN
 until
 Christmas
@@ -658,12 +671,12 @@ Friendship bracelet craft set
 girl · 10 years
 HOW IT WORKS
 Three steps to a smile
-Pick & reserve a wish. Pick a wish you would like to buy and reserve it, so nobody else can take it. Tap the wish for a gift idea – the links are just inspiration.
+Pick & reserve a wish. Pick a wish you would like to buy and reserve it, so nobody else can take it. Tap the wish for a gift idea.
 🎄 To the tree ↑
 No. 7
-Buy & wrap the gift. Spend max. €20–30 on the gift, put it in a gift bag and write the wish number clearly on it. If you like, add a few Christmas greetings for the child.
+Buy the gift & put it in a gift bag. Max. €20–30, packed loosely in a gift bag (Friedensdorf checks every gift), with the wish number clearly on it. A Christmas note for the child is very welcome.
 No. 7
-Send or bring it. Hand the wrapped gift over in person to Anika – or send it directly to Friedensdorf: put it in a shipping box and write “Wishing Tree 2026” on the parcel. It needs to arrive by 22 December (22 days left).
+Send or bring it. Hand the gift bag over in person to Anika – or send it directly to Friedensdorf: put it in a shipping box and write “Wishing Tree 2026” on the parcel. It needs to arrive by 22 December (21 days left).
 Two ways to get it there
 Option A – Bring it to Anika Lerch
 Hand it over in person to Anika Lerch, who brings all gifts to Friedensdorf International together.
@@ -673,12 +686,13 @@ Post it straight to their address – ideal if you don't live nearby.
 Friedensdorf International
 Lanterstraße 21
 46539 Dinslaken
+Deutschland
 BACKGROUND
 Why – and who it's for
 WHO WE'RE COLLECTING FOR
 Friedensdorf International
 
-Since 1967, Friedensdorf has been helping injured and sick children from war and crisis zones with medical treatment here in Europe, because the structures are missing at home or the treatment is unaffordable for their families.
+Since 1967, Friedensdorf International has been helping injured and sick children from war and crisis zones with medical treatment here in Europe, because the structures are missing at home or the treatment is unaffordable for their families.
 
 CHRISTMAS AT FRIEDENSDORF
 
@@ -693,7 +707,7 @@ Want to know more? friedensdorf.de
 PERSONAL
 Why I'm doing this
 
-My family has supported Friedensdorf for as long as I can remember. I still remember packing food parcels together during Advent. Later, I organised wishing tree campaigns at the companies I worked for. This year, for the first time, I'm running it by myself, to give something back and bring a little extra joy to children who could use it most – and I'd be so happy if you joined in.
+My family has supported Friedensdorf for as long as I can remember. I still remember packing food parcels together during Advent. Later, I organised wishing tree campaigns at the companies I worked for. This year, for the first time, I'm running it by myself, to bring a little joy to children going through a hard time – and I'd be so happy if you joined in.
 
 Thank you for taking part, Anika
 
@@ -715,22 +729,22 @@ Copy
 
 * A private initiative of Anika Lerch together with Friedensdorf International. All donations go directly to Friedensdorf International.
 
-GIFT WRAPPING TIPS
-Wrap it with care – for the child and the planet
-🧣
-Reuse what you have
+GIFT BAG TIPS
+Given with care – for the child and the planet
+🛍️
+Gift bag, not wrapping paper
 
-A scarf, a tea towel, fabric scraps (furoshiki style) or the pages of a nice magazine make beautiful wrapping – and give old things a second life.
+Friedensdorf International checks every gift before it's handed over. So please don't wrap it – put it in a nice gift bag instead.
 
-📜
-Paper, not plastic
+♻️
+Reuse a bag
 
-Choose recycled kraft paper or old maps and skip glitter and foil – they can't be recycled. Tie it with string or use paper tape.
+A fabric bag, a tote or a gift bag you already have is perfect. Close it loosely with string or a ribbon – no tape.
 
 🏷️
 Label it clearly
 
-Write the wish number and “Wishing Tree 2026” clearly on the outside of the wrapped gift – but not what's inside. That's how every gift finds the right child.
+Write the wish number and “Wishing Tree 2026” clearly on the gift bag (or tie a tag to it). That's how every gift finds the right child.
 
 🧸
 Safe for little ones
@@ -761,21 +775,21 @@ How much should a gift cost?
 
 Max. €20–30. Please don't go above it, so it stays fair between the children.
 
-How do I wrap and label the gift?
+How do I pack and label the gift?
 
-You don't have to wrap it in paper – a Christmas gift bag works just as well, since Friedensdorf's staff need to check before handing it over that the right gift reaches the right child. What matters: write the wish number and "Wishing Tree 2026" clearly on the outside – for example "No. 007 · Wishing Tree 2026". Please don't write what's inside.
+You do NOT have to wrap your gift – ideally, use a Christmas gift bag. Before handing out the gifts, the Friedensdorf team needs to check that the right gift reaches the right child. What matters is that you write the wish number and "Wishing Tree 2026" clearly on the outside – for example "No. 007 · Wishing Tree 2026". Please don't write what's inside.
 
 When and where does my gift go?
 
-When you reserve, you choose: bring it to Anika Lerch (Bert Haanstrakade 132, 1087DN Amsterdam), or send it directly to Friedensdorf International (Friedensdorf International Lanterstraße 21 46539 Dinslaken). Please send the gifts by 22 December 2026.
+When you reserve, you choose: bring it to Anika Lerch (Bert Haanstrakade 132, 1087DN Amsterdam), or send it directly to Friedensdorf International (Friedensdorf International Lanterstraße 21 46539 Dinslaken Deutschland). Please send the gifts by 22 December 2026.
 
 Why does the parcel go to Dinslaken and not to Oberhausen?
 
-Dinslaken is where Friedensdorf International collects all parcels. From there, every gift is brought to Friedensdorf in good time. That's why the reference "Wishing Tree 2026" and the wish number on the outside of the package matter so much – it's how each gift reaches the right child.
+Dinslaken is the headquarters of Friedensdorf International. All parcels arrive there and are brought in good time to the nearby children's home in Oberhausen. That's why the reference "Wishing Tree 2026" and the wish number on the outside of the package matter so much – it's how each gift reaches the right child.
 
 I'm not nearby – can I still take part?
 
-Yes! When reserving, choose "send it directly to Friedensdorf International" and post your package to: Friedensdorf International Lanterstraße 21 46539 Dinslaken. Please send it so it arrives by 22 December 2026.
+Yes! When reserving, choose "send it directly to Friedensdorf International" and post your package to: Friedensdorf International Lanterstraße 21 46539 Dinslaken Deutschland. Please send it so it arrives by 22 December 2026.
 
 Can I donate money instead?
 
@@ -785,9 +799,13 @@ Can I grant more than one wish?
 
 Absolutely! Just reserve more tags – ideally once everyone has had a chance to pick one.
 
+How do I get back to my reservation?
+
+Tap your yellow tag on the tree. On the device you reserved with, you'll see all the details straight away. On another device, enter the email address you reserved with in the box "Is this your wish?" – if wish and email match, you'll see your details and can download the confirmation again. Everyone else only sees that the wish is taken.
+
 I can't grant my wish after all – what now?
 
-No problem: until 20 December 2026, tap your tag and choose "Release reservation". The wish goes back on the tree so someone else can take it. You can also reach out to me directly at anikalerch@greenfriend.org – I'll make sure the gap is filled before Christmas.
+No problem: open your reservation as described above and until 20 December 2026, tap "Release reservation". The wish goes back on the tree so someone else can take it. You can also reach out to me directly at anikalerch@greenfriend.org – I'll make sure the gap is filled before Christmas.
 
 What happens to my data?
 
@@ -820,8 +838,9 @@ Send it directly to Friedensdorf International
 Friedensdorf International
 Lanterstraße 21
 46539 Dinslaken
+Deutschland
 
-After reserving you'll see all the details right away and can download them as a PDF – if you send it by post, including the parcel label.
+After reserving you'll see all the details right away and can download them as a PDF, including a label (for the gift bag, or for the parcel if you post it).
 
 🎁 Grant this wish
 
@@ -841,20 +860,20 @@ Simon Jump dance/play mat↗
 
 Important: download your reservation so you have all the details ready for the next steps.
 
-📄 Download confirmation
+📄 Download confirmation & label
 1
 Buy the gift
 
 For max. €20–30.
 
 2
-Gift-wrap it & label it with:
+Put it in a gift bag & label it with:
 No. 001
 Wishing Tree 2026
 3
 Bring it
 
-Bring the wrapped gift to Anika Lerch by 22 December 2026:
+Bring the gift bag to Anika Lerch by 22 December 2026:
 
 Bert Haanstrakade 132, 1087DN Amsterdam
 
@@ -883,17 +902,18 @@ Buy the gift
 For max. €20–30.
 
 2
-Gift-wrap it & label it with:
+Put it in a gift bag & label it with:
 No. 001
 Wishing Tree 2026
 3
 Send it
 
-Put the wrapped gift in a shipping box and write No. 001 on the box as well. Post it to Friedensdorf International so it arrives by 22 December 2026:
+Put the gift bag in a shipping box and write No. 001 on the box as well. Post it to Friedensdorf International so it arrives by 22 December 2026:
 
 Friedensdorf International
 Lanterstraße 21
 46539 Dinslaken
+Deutschland
 
 Would you rather bring it to Anika Lerch?
 
@@ -922,6 +942,12 @@ Bop It game
 💶 €20–30
 
 ✨ is already being granted – someone else has reserved it. More wishes are waiting for you on the tree.
+
+Is this your wish?
+
+Enter the email address you reserved with to see your details or release the reservation.
+
+Open
 
 Choose another wish
 ```
@@ -986,7 +1012,7 @@ You can ask at any time what is stored about you, have it corrected or deleted, 
 Every wish has been granted. Thank you!
 🎉 Every wish has been granted!
 
-Thank you so much to everyone who took part. You can still support Friedensdorf International with a donation.
+Thank you so much to everyone who took part. You can still support Friedensdorf with a donation.
 
 ♥ Donate to Friedensdorf International
 ```

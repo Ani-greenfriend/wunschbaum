@@ -11,9 +11,9 @@ lines = proto.split('\n')
 def block(a, b):  # 1-based inclusive line numbers of prototype.html
     return '\n'.join(lines[a - 1:b])
 
-css = block(10, 500)  # inside <style> … </style>
-body = block(504, 680)  # inside <body> … before <script>
-js = block(682, 2033)  # inside <script> … </script>
+css = block(10, 503)  # inside <style> … </style>
+body = block(507, 683)  # inside <body> … before <script>
+js = block(685, 2057)  # inside <script> … </script>
 
 def sub(text, old, new, count=1):
     n = text.count(old)
@@ -187,6 +187,22 @@ js = sub(js, '''  const readOnly = !S.demo && (S.canWrite===false);''',
   const readOnly = false;''')
 js = sub(js, '''  if(mine){ openModal(successHTML(w,c,true,r.delivery)); bindSuccess(w,c); return; }''',
              '''  if(mine){ const t=S.tokens[w.code]||{}; openModal(successHTML(w,c,true,t.delivery||r.delivery)); bindSuccess(w,c); return; }''')
+
+# Claim-by-email (spec "Open your reservation with your email"): the check runs
+# server-side in `manage` (action "claim"), never a client-side hash compare;
+# a match returns a fresh token, same as a personal link.
+CLAIM = r'''    const go=async()=>{ const e=($("#clMail").value||"").trim(); if(!e){ $("#clErr").textContent=L("Please enter your email address.","Bitte gib deine E-Mail-Adresse ein."); return; }
+      const btn=$("#clBtn"); btn.disabled=true;
+      try{
+        const d=await api("manage",{action:"claim", code:w.code, email:e});
+        S.tokens[w.code]={token:d.token, delivery:d.reservation.delivery, canRelease:d.reservation.can_release}; saveTokens();
+        S.reservations[w.id]={wishId:w.id, by:S.me, delivery:d.reservation.delivery};
+        openModal(successHTML(w,c,true,d.reservation.delivery)); bindSuccess(w,c); refresh();
+      }catch(err){
+        btn.disabled=false;
+        $("#clErr").textContent = err.code==="too_many_attempts" ? L("Too many attempts – please write to anikalerch@greenfriend.org.","Zu viele Versuche – bitte schreib an anikalerch@greenfriend.org.") : L("This email doesn't match the reservation.","Diese E-Mail-Adresse passt nicht zu der Reservierung.");
+      } };'''
+js = replace_between(js, '    let tries=0;', '    $("#clBtn").onclick=go;', CLAIM + '\n')
 
 RESERVE = r'''async function reserve(w){
   const btn=$("#resBtn"), err=$("#resErr");

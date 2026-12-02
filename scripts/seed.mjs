@@ -24,7 +24,7 @@ const need = (k) => {
   return table[k];
 };
 const stripLink = (v) => v.replace(/\s*\((tel:|https?:)[^)]*\)\s*$/, '');
-const lines = (v) => v.replace(/\s*\(three lines\)\s*$/, '').split(' / ').join('\n');
+const lines = (v) => v.replace(/\s*\((?:two|three|four|five)\s+lines\)\s*$/, '').split(' / ').join('\n');
 const [titleDe, titleEn] = need('title_de / title_en').split(' / ');
 
 // ---- campaign: long texts ----

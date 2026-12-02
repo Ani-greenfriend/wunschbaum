@@ -19,23 +19,23 @@ Exact texts as on the live prototype on 1 December 2026. Claude Code seeds the `
 | payment_reference_de | Wishing Tree 2026 |
 | payment_reference_en | Wishing Tree 2026 |
 | address_organiser | Bert Haanstrakade 132, 1087DN Amsterdam |
-| address_direct | Friedensdorf International / Lanterstraße 21 / 46539 Dinslaken (three lines) |
+| address_direct | Friedensdorf International / Lanterstraße 21 / 46539 Dinslaken / Deutschland (four lines) |
 | bank_details | Aktion Friedensdorf e.V. / Stadtsparkasse Oberhausen / IBAN DE59 3655 0000 0000 1024 00 / BIC WELADED1OBH |
 
 ## why_de (heading „Warum ich das mache“)
 
-Meine Familie unterstützt das Friedensdorf, solange ich denken kann. Ich erinnere mich noch gut daran, wie wir in der Adventszeit gemeinsam Lebensmittelpakete gepackt haben. Später habe ich bei meinen Arbeitgebern Wunschbaumaktionen organisiert. Dieses Jahr stelle ich die Aktion zum ersten Mal allein auf die Beine, um Kindern, die es nicht so gut haben wie wir, etwas zurückzugeben – und freue mich sehr, wenn du dabei bist.
+Meine Familie unterstützt das Friedensdorf, solange ich denken kann. Ich erinnere mich noch gut daran, wie wir in der Adventszeit gemeinsam Lebensmittelpakete gepackt haben. Später habe ich bei meinen Arbeitgebern Wunschbaumaktionen organisiert. Dieses Jahr stelle ich die Aktion zum ersten Mal allein auf die Beine, um Kindern in einer schweren Zeit etwas zurückzugeben – und freue mich sehr, wenn du dabei bist.
 
 ## why_en (heading “Why I'm doing this”)
 
-My family has supported Friedensdorf for as long as I can remember. I still remember packing food parcels together during Advent. Later, I organised wishing tree campaigns at the companies I worked for. This year, for the first time, I'm running it by myself, to give something back and bring a little extra joy to children who could use it most – and I'd be so happy if you joined in.
+My family has supported Friedensdorf for as long as I can remember. I still remember packing food parcels together during Advent. Later, I organised wishing tree campaigns at the companies I worked for. This year, for the first time, I'm running it by myself, to bring a little joy to children going through a hard time – and I'd be so happy if you joined in.
 
 Below the text: „Danke für Eure Teilnahme, Anika“ / “Thank you for taking part, Anika”
 
 ## for_whom_de (heading „Friedensdorf International“)
 
 ```
-Seit 1967 hilft das Friedensdorf verletzten und kranken Kindern aus Kriegs- und Krisengebieten durch medizinische Behandlungen hier in Europa, weil die Strukturen vor Ort fehlen oder die Leistungen für die Familien unbezahlbar sind.
+Seit 1967 hilft Friedensdorf International verletzten und kranken Kindern aus Kriegs- und Krisengebieten durch medizinische Behandlungen hier in Europa, weil die Strukturen vor Ort fehlen oder die Leistungen für die Familien unbezahlbar sind.
 
 ## Weihnachten im Friedensdorf
 Auch in dieser Weihnachtszeit sind rund 170 Kinder fern von ihren Familien und ihrer Heimat. Ein kleiner erfüllter Wunsch schenkt ihnen in dieser schwierigen, aber hoffnungsvollen Zeit ein Lächeln über die Feiertage.
@@ -47,7 +47,7 @@ Wenn du noch mehr geben möchtest, hilft jede Spende an das Friedensdorf weiter:
 ## for_whom_en (heading “Friedensdorf International”)
 
 ```
-Since 1967, Friedensdorf has been helping injured and sick children from war and crisis zones with medical treatment here in Europe, because the structures are missing at home or the treatment is unaffordable for their families.
+Since 1967, Friedensdorf International has been helping injured and sick children from war and crisis zones with medical treatment here in Europe, because the structures are missing at home or the treatment is unaffordable for their families.
 
 ## Christmas at Friedensdorf
 This Christmas, around 170 children are far from their families and their home. Granting a small wish during this difficult but hopeful time brings them a smile over the holidays.

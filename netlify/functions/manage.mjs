@@ -1,7 +1,9 @@
 // manage — the token holder's narrow actions on their one reservation (access-matrix §6 #4, #5b).
-// actions: get | delivery (until the deadline) | release (until release_until, Europe/Berlin).
-// Only a row with status `reserved` is found; any other field or status is refused.
-import { db, json, readJson, validToken, hashToken, todayBerlin, sendEmail } from '../lib/common.mjs';
+// actions: get | delivery (until the deadline) | release (until release_until, Europe/Berlin) |
+// claim (spec "Open your reservation with your email": wish code + email, no token needed yet —
+// a match returns a fresh token, same shape as a personal link; the check and its 5-attempt/hour
+// limit run only in claim_reservation(), never by comparing a hash in the browser).
+import { db, json, readJson, validToken, validEmail, clean, newToken, hashToken, todayBerlin, sendEmail } from '../lib/common.mjs';
 import { releaseEmail } from '../lib/emails.mjs';
 
 export default async (req) => {
@@ -9,8 +11,26 @@ export default async (req) => {
   if (error) return error;
 
   const { token, action } = data;
+  if (!['get', 'delivery', 'release', 'claim'].includes(action)) return json(400, { error: 'bad_request' });
+
+  if (action === 'claim') {
+    const code = clean(data.code);
+    const email = clean(data.email).toLowerCase();
+    if (!/^\d{3}$/.test(code) || !validEmail(email)) return json(422, { error: 'invalid' });
+    try {
+      const s = db();
+      const newTok = newToken();
+      const { data: rel, error: e } = await s.rpc('claim_reservation', { p_code: code, p_email: email, p_new_token_hash: hashToken(newTok) });
+      if (e) throw new Error('claim_failed');
+      if (!rel.ok) return json(rel.error === 'too_many_attempts' ? 429 : 404, { error: rel.error });
+      return json(200, { ok: true, token: newTok, reservation: rel.reservation });
+    } catch {
+      console.error('manage: claim failed');
+      return json(503, { error: 'unavailable' });
+    }
+  }
+
   if (!validToken(token)) return json(404, { error: 'invalid_link' });
-  if (!['get', 'delivery', 'release'].includes(action)) return json(400, { error: 'bad_request' });
   if (action === 'delivery' && data.delivery !== 'organiser' && data.delivery !== 'direct') {
     return json(422, { error: 'invalid', fields: { delivery: 'invalid' } });
   }
