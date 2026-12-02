@@ -24,21 +24,21 @@ Exact texts as on the live prototype on 1 December 2026. Claude Code seeds the `
 
 ## why_de (heading „Warum ich das mache“)
 
-Meine Familie unterstützt das Friedensdorf, solange ich denken kann. Ich erinnere mich noch gut daran, wie wir in der Adventszeit gemeinsam Lebensmittelpakete für die Krisengebiete gepackt haben. Im Friedensdorf bekommen Kinder durch Operationen und medizinische Hilfe eine Chance auf ein gesundes Leben. Ich hoffe, dass wir durch diese Aktion den Kids in einer schweren Zeit ein kleines Lächeln ins Gesicht zaubern können, und freue mich sehr, wenn du dabei bist.
+Meine Familie unterstützt das Friedensdorf, solange ich denken kann. Ich erinnere mich noch gut daran, wie wir in der Adventszeit gemeinsam Lebensmittelpakete gepackt haben. Später habe ich bei meinen Arbeitgebern Wunschbaumaktionen organisiert. Dieses Jahr stelle ich die Aktion zum ersten Mal allein auf die Beine, um Kindern in einer schweren Zeit ein wenig Freude zu schenken – und freue mich sehr, wenn du dabei bist.
 
 ## why_en (heading “Why I'm doing this”)
 
-My family has supported Friedensdorf for as long as I can remember. I still clearly remember packing food parcels for crisis regions together during the Advent season. At Friedensdorf, children get a chance at a healthy life through operations and medical care. I hope that with this initiative we can put a small smile on their faces during a difficult time, and I'm really happy if you join in!
+My family has supported Friedensdorf for as long as I can remember. I still remember packing food parcels together during Advent. Later, I organised wishing tree campaigns at the companies I worked for. This year, for the first time, I'm running it by myself, to bring a little joy to children going through a difficult time – and I'd be so happy if you joined in.
 
 Below the text: „Danke für Eure Teilnahme, Anika“ / “Thank you for taking part, Anika”
 
 ## for_whom_de (heading „Friedensdorf International“)
 
 ```
-Seit 1967 hilft Friedensdorf International verletzten und kranken Kindern aus Kriegs- und Krisengebieten durch medizinische Behandlungen hier in Europa, weil die Strukturen vor Ort fehlen oder die Leistungen für die Familien unbezahlbar sind.
+Seit 1967 hilft Friedensdorf International in Oberhausen verletzten und kranken Kindern aus Kriegs- und Krisengebieten durch medizinische Behandlungen hier in Europa, weil die Strukturen vor Ort fehlen oder die Leistungen für die Familien unbezahlbar sind.
 
 ## Weihnachten im Friedensdorf
-Auch in dieser Weihnachtszeit sind rund 170 Kinder fern von ihren Familien und ihrer Heimat. Ein kleiner erfüllter Wunsch schenkt ihnen in dieser schwierigen, aber hoffnungsvollen Zeit ein Lächeln über die Feiertage.
+Dieses Weihnachten sind rund 170 Kinder weit weg von ihren Familien und ihrem Zuhause, um medizinisch behandelt zu werden. Einige von ihnen bleiben mehrere Monate für aufwendige medizinische Eingriffe. Spenden und Aktionen wie diese unterstützen den Verein und die Kinder vor Ort.
 
 ## Noch mehr helfen?
 Wenn du noch mehr geben möchtest, hilft jede Spende an das Friedensdorf weiter: für Lebensmittelpakete, Medikamente, Verbandsmaterial und Hilfsgüter, die direkt in den Heimatländern der Kinder gebraucht werden.
@@ -47,10 +47,10 @@ Wenn du noch mehr geben möchtest, hilft jede Spende an das Friedensdorf weiter:
 ## for_whom_en (heading “Friedensdorf International”)
 
 ```
-Since 1967, Friedensdorf International has been helping injured and sick children from war and crisis zones with medical treatment here in Europe, because the structures are missing at home or the treatment is unaffordable for their families.
+Since 1967, Friedensdorf International in Oberhausen has been helping injured and sick children from war and crisis zones with medical treatment here in Europe, because the structures are missing at home or the treatment is unaffordable for their families.
 
 ## Christmas at Friedensdorf
-This Christmas, around 170 children are far from their families and their home. Granting a small wish during this difficult but hopeful time brings them a smile over the holidays.
+This Christmas, around 170 children are far from their families and their home to receive treatment. Some of them stay for several months for complex medical procedures. Donations and initiatives like this support the organization and the children on site.
 
 ## Want to help even more?
 If you'd like to give even more, any donation to Friedensdorf helps: for food packages, medicine, bandages and relief supplies that are needed directly in the children's home countries.
