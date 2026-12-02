@@ -24,11 +24,11 @@ Exact texts as on the live prototype on 1 December 2026. Claude Code seeds the `
 
 ## why_de (heading „Warum ich das mache“)
 
-Meine Familie unterstützt das Friedensdorf, solange ich denken kann. Ich erinnere mich noch gut daran, wie wir in der Adventszeit gemeinsam Lebensmittelpakete gepackt haben. Später habe ich bei meinen Arbeitgebern Wunschbaumaktionen organisiert. Dieses Jahr stelle ich die Aktion zum ersten Mal allein auf die Beine, um Kindern in einer schweren Zeit ein wenig Freude zu schenken – und freue mich sehr, wenn du dabei bist.
+Meine Familie unterstützt das Friedensdorf, solange ich denken kann. Ich erinnere mich noch gut daran, wie wir in der Adventszeit gemeinsam Lebensmittelpakete für die Krisengebiete gepackt haben. Im Friedensdorf bekommen Kinder durch Operationen und medizinische Hilfe eine Chance auf ein gesundes Leben. Ich hoffe, dass wir durch diese Aktion den Kindern in einer schweren Zeit ein wenig Freude schenken können – und freue mich sehr, wenn du dabei bist.
 
 ## why_en (heading “Why I'm doing this”)
 
-My family has supported Friedensdorf for as long as I can remember. I still remember packing food parcels together during Advent. Later, I organised wishing tree campaigns at the companies I worked for. This year, for the first time, I'm running it by myself, to bring a little joy to children going through a difficult time – and I'd be so happy if you joined in.
+My family has supported Friedensdorf for as long as I can remember. I still clearly remember packing food parcels for crisis regions together during the Advent season. At Friedensdorf, children get a chance at a healthy life through surgeries and medical care. I hope that with this initiative we can bring a little joy to children going through a difficult time—and I'd be so happy if you joined in.
 
 Below the text: „Danke für Eure Teilnahme, Anika“ / “Thank you for taking part, Anika”
 
