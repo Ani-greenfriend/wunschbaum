@@ -164,7 +164,7 @@ Bastelset Freundschaftsbänder
 Mädchen · 10 Jahre
 SO FUNKTIONIERT'S
 Drei Schritte zu einem Lächeln
-Wunsch aussuchen & reservieren. Suche dir einen Wunsch aus, den du gern erfüllen möchtest, und reserviere ihn, damit ihn niemand anderes nimmt. Nach dem Reservieren kannst du Infos und Geschenklabel herunterladen.
+Wunsch aussuchen & reservieren. Suche dir einen Wunsch aus, den du gern erfüllen möchtest, und reserviere ihn, damit ihn niemand anderes nimmt. Downloade die Infos und das Label nach dem Reservieren.
 🎄 Zum Baum ↑
 No. 7
 Geschenk kaufen & in eine Geschenktüte einpacken. Max. €20–30, lose in eine Geschenktüte gepackt (das Friedensdorf prüft jedes Geschenk), Wunschnummer gut sichtbar darauf. Ein Weihnachtsgruß für das Kind ist herzlich willkommen.
@@ -671,7 +671,7 @@ Friendship bracelet craft set
 girl · 10 years
 HOW IT WORKS
 Three steps to a smile
-Pick & reserve a wish. Pick a wish you would like to buy and reserve it, so nobody else can take it. Once reserved, you can download the details and gift label.
+Pick & reserve a wish. Pick a wish you would like to buy and reserve it, so nobody else can take it. Download the info and label after reserving.
 🎄 To the tree ↑
 No. 7
 Buy the gift & put it in a gift bag. Max. €20–30, packed loosely in a gift bag (Friedensdorf checks every gift), with the wish number clearly on it. A Christmas note for the child is very welcome.
