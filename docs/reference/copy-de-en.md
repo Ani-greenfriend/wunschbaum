@@ -24,11 +24,11 @@ Exact texts as on the live prototype on 1 December 2026. Claude Code seeds the `
 
 ## why_de (heading „Warum ich das mache“)
 
-Meine Familie unterstützt das Friedensdorf, solange ich denken kann. Ich erinnere mich noch gut daran, wie wir in der Adventszeit gemeinsam Lebensmittelpakete für die Krisengebiete gepackt haben. Im Friedensdorf bekommen Kinder durch Operationen und medizinische Hilfe eine Chance auf ein gesundes Leben. Ich hoffe, dass wir durch diese Aktion den Kindern in einer schweren Zeit ein wenig Freude schenken können – und freue mich sehr, wenn du dabei bist.
+Meine Familie unterstützt das Friedensdorf, solange ich denken kann. Ich erinnere mich noch gut daran, wie wir in der Adventszeit gemeinsam Lebensmittelpakete gepackt haben. Im Friedensdorf bekommen Kinder durch Operationen und medizinische Hilfe eine Chance auf ein gesundes Leben. Ich hoffe, dass wir durch diese Aktion den Kindern in einer schweren Zeit ein wenig Freude schenken können – und freue mich sehr, wenn du dabei bist.
 
 ## why_en (heading “Why I'm doing this”)
 
-My family has supported Friedensdorf for as long as I can remember. I still clearly remember packing food parcels for crisis regions together during the Advent season. At Friedensdorf, children get a chance at a healthy life through surgeries and medical care. I hope that with this initiative we can bring a little joy to children going through a difficult time—and I'd be so happy if you joined in.
+My family has supported Friedensdorf for as long as I can remember. I still clearly remember packing food parcels together during the Advent season. At Friedensdorf, children get a chance at a healthy life through surgeries and medical care. I hope that with this initiative we can bring a little joy to children going through a difficult time—and I'd be so happy if you joined in.
 
 Below the text: „Danke für Eure Teilnahme, Anika“ / “Thank you for taking part, Anika”
 
@@ -47,7 +47,7 @@ Wenn du noch mehr geben möchtest, hilft jede Spende an das Friedensdorf weiter:
 ## for_whom_en (heading “Friedensdorf International”)
 
 ```
-Since 1967, Friedensdorf International in Oberhausen has been helping injured and sick children from war and crisis zones with medical treatment here in Europe, because the structures are missing at home or the treatment is unaffordable for their families.
+Since 1967, Friedensdorf International in Oberhausen has been helping injured and sick children from war and crisis zones with medical treatment here in Europe, because local healthcare infrastructure is lacking at home or the treatment is unaffordable for their families.
 
 ## Christmas at Friedensdorf
 This Christmas, around 170 children are far from their families and their home to receive treatment. Some of them stay for several months for complex medical procedures. Donations and initiatives like this support the organization and the children on site.
