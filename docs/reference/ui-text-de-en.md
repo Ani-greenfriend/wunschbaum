@@ -169,7 +169,7 @@ Wunsch aussuchen & reservieren. Suche dir einen Wunsch aus, den du gern erfülle
 No. 7
 Geschenk kaufen & in eine Geschenktüte einpacken. Max. €20–30, lose in eine Geschenktüte gepackt (das Friedensdorf prüft jedes Geschenk), Wunschnummer gut sichtbar darauf. Ein Weihnachtsgruß für das Kind ist herzlich willkommen.
 No. 7
-Schicken oder bringen. Gib die Geschenktüte persönlich bei Anika ab – oder schick es direkt an das Friedensdorf: packe es in einen Versandkarton und schreibe „Wishing Tree 2026“ auf das Paket. Es muss bis 22. Dezember ankommen (noch 21 Tage).
+Schicken oder bringen. Gib das Geschenk persönlich bei Anika ab – oder schick es im Paket an das Friedensdorf, mit dem Paketlabel außen drauf. Es muss bis 22. Dezember ankommen (noch 21 Tage).
 Zwei Wege zum Ziel
 Option A – Zu Anika Lerch bringen
 Übergib es persönlich an Anika Lerch – alle Geschenke werden dann gesammelt zu Friedensdorf International gebracht.
@@ -676,7 +676,7 @@ Pick & reserve a wish. Pick a wish you would like to buy and reserve it, so nobo
 No. 7
 Buy the gift & put it in a gift bag. Max. €20–30, packed loosely in a gift bag (Friedensdorf checks every gift), with the wish number clearly on it. A Christmas note for the child is very welcome.
 No. 7
-Send or bring it. Hand the gift bag over in person to Anika – or send it directly to Friedensdorf: put it in a shipping box and write “Wishing Tree 2026” on the parcel. It needs to arrive by 22 December (21 days left).
+Send or bring it. Hand the gift to Anika in person – or post it in a parcel to Friedensdorf with the label on the outside. It needs to arrive by 22 December (21 days left).
 Two ways to get it there
 Option A – Bring it to Anika Lerch
 Hand it over in person to Anika Lerch, who brings all gifts to Friedensdorf International together.
