@@ -70,6 +70,7 @@ Each Netlify function (tree, reserve, manage, pledge) holds the secret key, so i
 After setup, write docs/supabase-setup.md and update it at every save point that touches the database, in this order: (1) header — name, ref, URL, region, plan, population pattern, key system; (2) tables with fields, types, constraints, defaults; (3) rules per table with mechanism and matrix line; (4) triggers; (5) functions — security, callable by, checks first, does; (6) buckets (none); (7) Auth (none yet); (8) environment variable names (never values); (9) notes and flags; (10) change log — one line per migration file and date.
 
 ## Hard Rules
+- The organisation is always called "Friedensdorf International" (never "Friedensdorf Oberhausen"), in both languages and in all PDFs.
 - API keys never in any frontend file or commit; Netlify Functions read Netlify env vars. Always called server-side.
 - Netlify Identity: never (no auth in this tool). RLS: on every table from creation, never disabled. If a query fails, fix the query or the function — never loosen a table. `anon` holds no policy and no grant on any table.
 - Migrations: every schema, policy, trigger and function change via `apply_migration` with a name, saved in supabase/migrations/; `execute_sql` for reads and data fixes only.
@@ -93,8 +94,8 @@ No brand skill. The prototype's CSS custom properties are the brand: night green
 - Countdown to 25 Dec 00:00 local time (next year after 26 Dec); step 3 shows "(noch x Tage)" until the deadline 22 Dec 2026.
 - Budget "max. €20–30" everywhere. Label text in the confirmation "Nr. {code}" / "No. {code}" + "Wishing Tree 2026", no copy button — the gift is never on a label, in the PDF or in the copy text.
 - Confirmation has exactly three steps; no "on its way", no calendar reminder, no tracking field, nothing inside the gift.
-- Release: button at the bottom opens "Bist du sicher?"; allowed while today ≤ release_until (20 Dec 2026), hidden afterwards; the function refuses too.
-- Delivery: "organiser" = hand-over in person to Anika (Bert Haanstrakade 132, 1087DN Amsterdam) or "direct" = post to Friedensdorf International, Lanterstraße 21, 46539 Dinslaken (collection point); "Doch lieber …?" / "Would you rather …?" switches it on the same row.
+- Release: button at the bottom opens "Bist du sicher?"; a donor on another device opens their reservation with wish + email (server-side check in `manage`, 5 tries, never expose emails); allowed while today ≤ release_until (20 Dec 2026), hidden afterwards; the function refuses too.
+- Delivery: "organiser" = hand-over in person to Anika (Bert Haanstrakade 132, 1087DN Amsterdam) or "direct" = post to Friedensdorf International, Lanterstraße 21, 46539 Dinslaken, Deutschland (collection point); "Doch lieber …?" / "Would you rather …?" switches it on the same row.
 - Privacy: short notice overlay (spec "Footer and privacy short info") opened from the footer and from the link in every consent line; the open form stays intact. Wish pop-up shows "Zum Schutz der Kinder ohne Namen – nur mit Nummer."
 - Payment reference and label name: "Wishing Tree 2026" on both the DE and EN page. Donation reports carry no amount; repeats count.
 - Deadline passed: reserving closed, personal links still open. All granted: new headline + thank-you box with donate button. Music only after a tap: Jingle Bells → Deck the Halls → Stille Nacht → walk-up → loop, samples from /piano.
