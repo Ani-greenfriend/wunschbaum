@@ -919,7 +919,7 @@ function renderDonor(){
   $("#h-eyebrow").textContent = txt(c,"title")||L("Wishing Tree","Wunschbaum");
   $("#topOrg").innerHTML = `${L("for","für"+(/^Friedensdorf/i.test(c.org||"")?" das":""))} <b>${esc(c.org)}</b>`; $("#topOrg").hidden=false;
   $("#h-title").innerHTML = resCount>=ws.length && ws.length ? L(`Every wish has been <em>granted</em>. Thank you!`,`Alle Wünsche sind <em>erfüllt</em>. Danke!`) : L(`Every tag – a <em>child's wish</em>.`,`Jeder Anhänger – ein <em>Kinderwunsch</em>.`);
-  $("#h-text").innerHTML = `${L(`Pick a wish, buy the gift and send it – to bring a smile to a child at ${esc(c.org)}.`,`Suche dir einen Wunschanhänger aus, besorg das Geschenk und schick es auf die Reise – für einen kleinen Glücksmoment ${/^Friedensdorf/i.test(c.org||"")?"im":"bei"} ${esc(c.org)}.`)} <a href="#howto" class="howlink" id="howLink">${L("How it works","So funktioniert's")} ↓</a>`;
+  $("#h-text").innerHTML = `${L(`Pick a wish, buy the gift and send it – to bring a smile to a child at <b>${esc(c.org)}</b>.`,`Suche dir einen Wunschanhänger aus, besorg das Geschenk und schick es auf die Reise – für einen kleinen Glücksmoment ${/^Friedensdorf/i.test(c.org||"")?"im":"bei"} <b>${esc(c.org)}</b>.`)} <a href="#howto" class="howlink" id="howLink">${L("How it works","So funktioniert's")} ↓</a>`;
   $("#howLink").onclick=e=>{ e.preventDefault(); const t=$("#howto"); if(t) t.scrollIntoView({behavior:"smooth",block:"start"}); };
   $("#h-indep").hidden = true;
   $("#p-thanks").textContent = c.company ? L(`Thank you for taking part, ${c.company.split(" ")[0]}`,`Danke für Eure Teilnahme, ${c.company.split(" ")[0]}`) : ""; $("#p-thanks").hidden = !c.company;
