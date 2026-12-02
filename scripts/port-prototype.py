@@ -11,9 +11,9 @@ lines = proto.split('\n')
 def block(a, b):  # 1-based inclusive line numbers of prototype.html
     return '\n'.join(lines[a - 1:b])
 
-css = block(10, 503)  # inside <style> … </style>
-body = block(507, 683)  # inside <body> … before <script>
-js = block(685, 2057)  # inside <script> … </script>
+css = block(11, 504)  # inside <style> … </style>
+body = block(508, 683)  # inside <body> … before <script>
+js = block(686, 2058)  # inside <script> … </script>
 
 def sub(text, old, new, count=1):
     n = text.count(old)
@@ -292,6 +292,7 @@ js = sub(js, 'function symCount(c,gid){ return S.pledges.filter(p=>p.campaignId=
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
 <title>Weihnachtswunsch</title>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
