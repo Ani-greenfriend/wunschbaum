@@ -11,9 +11,9 @@ lines = proto.split('\n')
 def block(a, b):  # 1-based inclusive line numbers of prototype.html
     return '\n'.join(lines[a - 1:b])
 
-css = block(11, 504)  # inside <style> … </style>
-body = block(508, 683)  # inside <body> … before <script>
-js = block(686, 2058)  # inside <script> … </script>
+css = block(11, 505)  # inside <style> … </style>
+body = block(509, 684)  # inside <body> … before <script>
+js = block(687, 2059)  # inside <script> … </script>
 
 def sub(text, old, new, count=1):
     n = text.count(old)

@@ -1,5 +1,6 @@
 /* Lifted verbatim from docs/reference/prototype.html */
 :root{
+  color-scheme: dark;
   --night:#0a1c17; --night2:#0f2a22; --pine:#17402f; --pine2:#1f5a41; --pine3:#2b7352;
   --cream:#f8f1e4; --paper:#fbf6ec; --ink:#1d1a16; --muted:#8fa79b;
   --red:#c63d3a; --red2:#a92f2d; --gold:#e6b450; --gold2:#c99430;
