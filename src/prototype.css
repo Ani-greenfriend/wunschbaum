@@ -259,11 +259,11 @@ a{color:var(--gold)}
 .contactbox .cb-t span{font-weight:400;color:#8a826f}
 .contactbox input[type=text],.contactbox input:not([type]),.contactbox input[type=email]{width:100%;padding:10px 12px;border-radius:10px;border:1px solid #d8ccb5;background:#fff;color:var(--ink)}
 .bigtag label.consent,.consent{display:flex;margin:0;gap:8px;align-items:flex-start;font-size:12px;line-height:1.4;color:#6c6457}
-.consent input,.bigtag .consent input{margin-top:2px;flex:none;width:16px;height:16px;padding:0}
+.consent input,.bigtag .consent input{margin-top:2px;flex:none;width:16px;height:16px;padding:0;color-scheme:light}
 .deliv{background:#f3ead8;border-radius:14px;padding:12px;margin:8px 0 2px;text-align:left;display:grid;gap:8px}
 .deliv .cb-t{font-size:13px;font-weight:700;color:#4b4538}
 .bigtag label.dopt,.dopt{display:grid;grid-template-columns:auto 1fr;column-gap:8px;align-items:start;background:#fff;border:1px solid #e6ddcc;border-radius:12px;padding:10px 12px;cursor:pointer;margin:0!important}
-.dopt input{grid-row:1/3;margin-top:3px;width:16px!important;height:16px}
+.dopt input{grid-row:1/3;margin-top:3px;width:16px!important;height:16px;color-scheme:light}
 .dopt b{grid-column:2;font-size:14px;color:var(--ink)}
 .dopt span{display:block;grid-column:2;font-size:12px;color:#6c6457;white-space:pre-line}
 .dopt.on{border-color:var(--pine);box-shadow:inset 0 0 0 1px var(--pine);background:#fff}

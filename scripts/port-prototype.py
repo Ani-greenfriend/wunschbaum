@@ -13,7 +13,7 @@ def block(a, b):  # 1-based inclusive line numbers of prototype.html
 
 css = block(11, 505)  # inside <style> … </style>
 body = block(509, 684)  # inside <body> … before <script>
-js = block(687, 2059)  # inside <script> … </script>
+js = block(687, 2063)  # inside <script> … </script>
 
 def sub(text, old, new, count=1):
     n = text.count(old)

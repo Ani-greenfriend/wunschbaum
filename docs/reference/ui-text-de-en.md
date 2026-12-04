@@ -164,7 +164,7 @@ Bastelset Freundschaftsbänder
 Mädchen · 10 Jahre
 SO FUNKTIONIERT'S
 Drei Schritte zu einem Lächeln
-Wunsch aussuchen & reservieren. Suche dir einen Wunsch aus, den du gern erfüllen möchtest, und reserviere ihn, damit ihn niemand anderes nimmt. Downloade die Infos und das Label nach dem Reservieren.
+Wunsch aussuchen & reservieren. Suche dir einen Wunsch aus, den du gern erfüllen möchtest, und reserviere ihn, damit ihn niemand anderes nimmt. Downloade die Infos und das Label nach dem Reservieren. Ein Klick auf den Wunsch zeigt eine Geschenkidee – nur zur Inspiration, es muss nicht genau dieses Produkt sein.
 🎄 Zum Baum ↑
 No. 7
 Geschenk kaufen & in eine Geschenktüte einpacken. Max. €20–30, lose in eine Geschenktüte gepackt (das Friedensdorf prüft jedes Geschenk), Wunschnummer gut sichtbar darauf. Ein Weihnachtsgruß für das Kind ist herzlich willkommen.
@@ -268,6 +268,14 @@ Wie viel sollte ein Geschenk kosten?
 
 Maximal €20–30. Bitte nicht darüber, damit es zwischen den Kindern fair bleibt.
 
+Kann ich das Geschenk direkt bei einem Onlineshop bestellen und liefern lassen?
+
+Ja, das geht. Gib als Lieferadresse Friedensdorf International Lanterstraße 21 46539 Dinslaken Deutschland an. Wichtig: Füge über die Geschenkoption bzw. Geschenknachricht des Shops eine Notiz mit „Wishing Tree 2026“ und deiner Wunschnummer hinzu – zum Beispiel „Nr. 007 · Wishing Tree 2026“. Ohne diese Notiz kann das Geschenk leider keinem Kind zugeordnet werden.
+
+Muss ich genau das verlinkte Produkt kaufen?
+
+Nein. Der Link ist nur eine Inspiration. Du kannst gern etwas Ähnliches kaufen – zum Beispiel eine andere Marke oder ein anderes Modell –, solange es zum Wunsch passt und im Budget bleibt.
+
 Wie packe und beschrifte ich das Geschenk?
 
 Du musst dein Geschenk NICHT zwingend einpacken, im Idealfall nutzt du eine Weihnachtstüte. Die Mitarbeitenden vom Friedensdorf müssen vor der Vergabe nämlich prüfen, ob das richtige Geschenk auch das richtige Kind erreicht. Wichtig ist, außen gut sichtbar die Wunschnummer und „Wishing Tree 2026“ draufzuschreiben – zum Beispiel „Nr. 007 · Wishing Tree 2026“. Bitte nicht draufschreiben, was drin ist.
@@ -317,6 +325,7 @@ Musik
 ×
 WUNSCH NR. 001
 Simon Jump Spielmatte↗
+💡 Nur eine Idee – es muss nicht genau dieses Produkt sein. Etwas Ähnliches ist genauso schön.
 👦 Junge, 10 Jahre
 💶 €20–30
 
@@ -346,6 +355,7 @@ Mit dem Reservieren sagst du zu, dass das Geschenk bis 22. Dezember 2026 ankommt
 ×
 WUNSCH NR. 001
 Simon Jump Spielmatte↗
+💡 Nur eine Idee – es muss nicht genau dieses Produkt sein. Etwas Ähnliches ist genauso schön.
 👦 Junge, 10 Jahre
 💶 €20–30
 
@@ -381,6 +391,7 @@ Zurück zum Baum Reservierung aufheben
 ×
 WUNSCH NR. 001
 Simon Jump Spielmatte↗
+💡 Nur eine Idee – es muss nicht genau dieses Produkt sein. Etwas Ähnliches ist genauso schön.
 👦 Junge, 10 Jahre
 💶 €20–30
 
@@ -671,7 +682,7 @@ Friendship bracelet craft set
 girl · 10 years
 HOW IT WORKS
 Three steps to a smile
-Pick & reserve a wish. Pick a wish you would like to buy and reserve it, so nobody else can take it. Download the info and label after reserving.
+Pick & reserve a wish. Pick a wish you would like to buy and reserve it, so nobody else can take it. Download the info and label after reserving. Tap the wish for a gift idea – just for inspiration, it doesn't have to be that exact product.
 🎄 To the tree ↑
 No. 7
 Buy the gift & put it in a gift bag. Max. €20–30, packed loosely in a gift bag (Friedensdorf checks every gift), with the wish number clearly on it. A Christmas note for the child is very welcome.
@@ -775,6 +786,14 @@ How much should a gift cost?
 
 Max. €20–30. Please don't go above it, so it stays fair between the children.
 
+Can I order the gift from an online shop and have it delivered directly?
+
+Yes, that works. Use Friedensdorf International Lanterstraße 21 46539 Dinslaken Deutschland as the delivery address. Important: add a note with "Wishing Tree 2026" and your wish number using the shop's gift option or gift message – for example "No. 007 · Wishing Tree 2026". Without this note, the gift can't be matched to a child.
+
+Do I have to buy the exact product in the link?
+
+No. The link is just for inspiration. Feel free to buy something similar – another brand or model, for example – as long as it matches the wish and stays within the budget.
+
 How do I pack and label the gift?
 
 You do NOT have to wrap your gift – ideally, use a Christmas gift bag. Before handing out the gifts, the Friedensdorf team needs to check that the right gift reaches the right child. What matters is that you write the wish number and "Wishing Tree 2026" clearly on the outside – for example "No. 007 · Wishing Tree 2026". Please don't write what's inside.
@@ -824,6 +843,7 @@ Music
 ×
 WISH NO. 001
 Simon Jump dance/play mat↗
+💡 Just an idea – it doesn't have to be this exact product. Something similar is just as lovely.
 👦 Boy, 10 years
 💶 €20–30
 
@@ -853,6 +873,7 @@ By reserving you commit to getting the gift there by 22 December 2026. You can r
 ×
 WISH NO. 001
 Simon Jump dance/play mat↗
+💡 Just an idea – it doesn't have to be this exact product. Something similar is just as lovely.
 👦 Boy, 10 years
 💶 €20–30
 
@@ -888,6 +909,7 @@ Back to the tree Release reservation
 ×
 WISH NO. 001
 Simon Jump dance/play mat↗
+💡 Just an idea – it doesn't have to be this exact product. Something similar is just as lovely.
 👦 Boy, 10 years
 💶 €20–30
 
