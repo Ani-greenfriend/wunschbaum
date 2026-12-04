@@ -682,7 +682,7 @@ Friendship bracelet craft set
 girl · 10 years
 HOW IT WORKS
 Three steps to a smile
-Pick & reserve a wish. Choose a wish you'd like to grant. Tapping the wish shows a gift idea for inspiration – you don't have to buy the gift through this page. Reserve the wish and download the info and label.
+Pick & reserve a wish. Pick a wish you'd like to fulfill. Clicking on the wish shows a gift idea for inspiration – you don't have to buy it through the exact website. Reserve the wish and download the info and label.
 🎄 To the tree ↑
 No. 7
 Buy the gift & put it in a gift bag. Max. €20–30, packed loosely in a gift bag (Friedensdorf checks every gift), with the wish number clearly on it. A Christmas note for the child is very welcome.
