@@ -142,7 +142,7 @@ Key format: legacy JWT keys (`eyJ…`) — the extension wrote the legacy servic
 ## 9. Notes and flags
 
 - Advisor "RLS enabled, no policy" (INFO) on all six tables is intended: default deny, all access through the Netlify functions.
-- Seed: `node scripts/seed.mjs` prints idempotent SQL (campaign from docs/reference/copy-de-en.md, 41 wishes from wishes.csv); applied 1 Dec 2026 via execute_sql. Re-running it updates texts and wishes and never touches reservations or pledges.
+- Seed: `node scripts/seed.mjs` prints idempotent SQL (campaign from docs/reference/copy-de-en.md, wishes from wishes.csv — 41 at launch, 61 since 10 Dec 2026); applied 1 Dec 2026 via execute_sql. Re-running it updates texts and wishes and never touches reservations or pledges.
 - Retention: on 31 January 2027 anonymise donor_name, donor_email (and manage_token_hash) in reservations, pledges and releases (manual runbook step).
 
 - Refusal test 1 Dec 2026 (SQL as role `anon`, same role as REST with the publishable key): select, insert, delete on all six tables → 42501 permission denied; `release_reservation` → 42501. Direct REST from the build container is blocked by its network policy; repeat over REST once live.
@@ -167,3 +167,4 @@ Key format: legacy JWT keys (`eyJ…`) — the extension wrote the legacy servic
 | 2026-12-02 | 20261202134816_claim_reservation_by_email.sql | reservations gains `claim_attempts`/`claim_attempts_at`; new function `claim_reservation` for spec v1.2's "Open your reservation with your email" |
 | 2026-12-02 | 20261202144701_fix_claim_reservation_no_rollback.sql | `claim_reservation` no longer raises for a wrong email or rate limit — it rolled back its own attempt-counter update; returns jsonb instead |
 | 2026-12-02 | (data, scripts/seed.mjs) | campaign re-seeded again: `address_direct` gains a trailing "Deutschland" line; `purposeText`/`purposeText_de` updated (shorter "um Kindern in einer schweren Zeit etwas zurückzugeben") |
+| 2026-12-10 | (data, execute_sql INSERT) | 20 new wishes 042–061 inserted (INSERT only; no existing wish or reservation touched; organiser backup taken first); also appended to docs/wishes.csv so the seed reproduces them. Total 61 wishes, 40 granted |
